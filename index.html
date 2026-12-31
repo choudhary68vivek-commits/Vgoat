@@ -4,404 +4,411 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061a13">
 
 <title>VGOAT | Vivek Poonia</title>
-<meta name="description" content="VGOAT — The personal portfolio of Vivek Poonia. Think Beyond the Limits.">
-<meta name="theme-color" content="#061a13">
+<meta name="description" content="VGOAT — Vivek Poonia's personal digital portfolio. Think Beyond the Limits.">
 
 <style>
 :root {
-    --bg: #061a13;
-    --bg2: #0b241a;
-    --green: #123d2b;
-    --gold: #d8bd83;
-    --gold-light: #f2dfb0;
-    --white: #f5f2e9;
-    --muted: #b5c2b8;
-    --border: rgba(216,189,131,.25);
+    --bg:#061a13;
+    --green:#123d2b;
+    --gold:#d8bd83;
+    --gold2:#f2dfb0;
+    --white:#f5f2e9;
+    --muted:#b5c2b8;
+    --border:rgba(216,189,131,.25);
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--bg);
-    color: var(--white);
-    overflow-x: hidden;
-    line-height: 1.6;
+    font-family:Arial, sans-serif;
+    background:var(--bg);
+    color:var(--white);
+    overflow-x:hidden;
+    line-height:1.6;
 }
 
 a {
-    color: inherit;
-    text-decoration: none;
+    text-decoration:none;
+    color:inherit;
 }
 
 header {
-    width: 100%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 100;
-    background: rgba(6,26,19,.88);
-    backdrop-filter: blur(16px);
-    border-bottom: 1px solid var(--border);
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:100;
+    background:rgba(6,26,19,.8);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--border);
 }
 
 .navbar {
-    max-width: 1250px;
-    margin: auto;
-    padding: 18px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    max-width:1250px;
+    margin:auto;
+    padding:17px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
 .logo {
-    font-family: Georgia, serif;
-    font-size: 27px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    color: var(--gold);
+    color:var(--gold);
+    font-family:Georgia,serif;
+    font-size:27px;
+    font-weight:bold;
+    letter-spacing:3px;
 }
 
 .logo span {
-    color: var(--white);
+    color:var(--white);
 }
 
 nav {
-    display: flex;
-    gap: 27px;
-    align-items: center;
+    display:flex;
+    align-items:center;
+    gap:25px;
 }
 
 nav a {
-    color: var(--muted);
-    font-size: 13px;
-    transition: .3s;
+    color:var(--muted);
+    font-size:13px;
+    transition:.3s;
 }
 
 nav a:hover {
-    color: var(--gold);
+    color:var(--gold);
 }
 
 .menu-btn {
-    display: none;
-    border: 1px solid var(--border);
-    background: transparent;
-    color: var(--gold);
-    padding: 8px 12px;
-    font-size: 20px;
-    cursor: pointer;
+    display:none;
+    background:transparent;
+    color:var(--gold);
+    border:1px solid var(--border);
+    padding:8px 12px;
+    font-size:20px;
 }
 
 .hero {
-    min-height: 100vh;
-    padding: 140px 8% 80px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
+    min-height:100vh;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:130px 7% 80px;
+    overflow:hidden;
     background:
-      radial-gradient(ellipse at center, rgba(24,77,51,.65), transparent 60%),
-      linear-gradient(135deg,#061a13,#0b241a 55%,#061a13);
+      radial-gradient(ellipse at 50% 45%,#123c2a 0%,#091e15 48%,#061a13 80%);
 }
 
-.hero::before,
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 480px;
-    height: 480px;
-    border: 1px solid rgba(216,189,131,.12);
-    border-radius: 50%;
-    pointer-events: none;
+#three-scene {
+    position:absolute;
+    inset:0;
+    z-index:1;
 }
 
-.hero::after {
-    width: 650px;
-    height: 650px;
+#three-scene canvas {
+    width:100%;
+    height:100%;
+    display:block;
 }
 
 .hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 850px;
+    position:relative;
+    z-index:3;
+    pointer-events:none;
+    max-width:850px;
+}
+
+.hero-content a {
+    pointer-events:auto;
 }
 
 .hero-label {
-    color: var(--gold);
-    letter-spacing: 5px;
-    font-size: 12px;
-    text-transform: uppercase;
-    margin-bottom: 25px;
+    color:var(--gold);
+    letter-spacing:5px;
+    text-transform:uppercase;
+    font-size:11px;
+    margin-bottom:20px;
 }
 
 .hero h1 {
-    font-family: Georgia, serif;
-    font-size: clamp(65px,12vw,135px);
-    line-height: 1;
-    letter-spacing: 7px;
-    color: var(--gold);
-    text-shadow: 0 8px 35px rgba(216,189,131,.15);
+    font-family:Georgia,serif;
+    font-size:clamp(65px,12vw,135px);
+    line-height:1;
+    letter-spacing:7px;
+    color:var(--gold);
+    text-shadow:0 5px 35px rgba(216,189,131,.25);
 }
 
 .hero h2 {
-    font-family: Georgia, serif;
-    font-weight: normal;
-    font-size: clamp(22px,4vw,38px);
-    margin-top: 25px;
+    font-family:Georgia,serif;
+    font-size:clamp(22px,4vw,38px);
+    font-weight:normal;
+    margin-top:22px;
 }
 
 .hero p {
-    color: var(--muted);
-    max-width: 620px;
-    margin: 20px auto 32px;
+    color:var(--muted);
+    max-width:600px;
+    margin:18px auto 28px;
 }
 
 .btn {
-    display: inline-block;
-    padding: 13px 27px;
-    border: 1px solid var(--gold);
-    color: var(--gold);
-    margin: 7px;
-    font-size: 13px;
-    letter-spacing: 1px;
-    transition: .3s;
+    display:inline-block;
+    padding:13px 26px;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    margin:6px;
+    font-size:12px;
+    letter-spacing:1px;
+    transition:.3s;
 }
 
 .btn.primary {
-    background: var(--gold);
-    color: var(--bg);
+    background:var(--gold);
+    color:var(--bg);
 }
 
 .btn:hover {
-    background: var(--gold-light);
-    color: var(--bg);
-    transform: translateY(-3px);
+    background:var(--gold2);
+    color:var(--bg);
+    transform:translateY(-3px);
+}
+
+.scroll-hint {
+    position:absolute;
+    z-index:4;
+    bottom:24px;
+    color:var(--gold);
+    font-size:10px;
+    letter-spacing:3px;
 }
 
 .section {
-    padding: 100px 8%;
-    max-width: 1250px;
-    margin: auto;
+    max-width:1250px;
+    margin:auto;
+    padding:100px 8%;
 }
 
 .section-heading {
-    text-align: center;
-    margin-bottom: 55px;
+    text-align:center;
+    margin-bottom:50px;
 }
 
 .section-heading span {
-    color: var(--gold);
-    font-size: 11px;
-    letter-spacing: 4px;
-    text-transform: uppercase;
+    color:var(--gold);
+    letter-spacing:4px;
+    font-size:11px;
+    text-transform:uppercase;
 }
 
 .section-heading h2 {
-    font-family: Georgia, serif;
-    font-size: clamp(32px,5vw,48px);
-    font-weight: normal;
-    margin-top: 12px;
+    font-family:Georgia,serif;
+    font-weight:normal;
+    font-size:clamp(32px,5vw,48px);
+    margin-top:10px;
 }
 
 .section-heading p {
-    color: var(--muted);
-    margin-top: 12px;
+    color:var(--muted);
+    margin-top:10px;
 }
 
 .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 55px;
-    align-items: center;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:50px;
 }
 
 .about-mark {
-    min-height: 330px;
-    border: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: radial-gradient(circle,rgba(216,189,131,.12),transparent 65%);
-    position: relative;
+    min-height:330px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    border:1px solid var(--border);
+    background:radial-gradient(circle,rgba(216,189,131,.12),transparent 65%);
 }
 
 .about-mark strong {
-    font-family: Georgia,serif;
-    font-size: clamp(65px,10vw,110px);
-    color: var(--gold);
-    letter-spacing: 5px;
+    font-family:Georgia,serif;
+    font-size:clamp(55px,9vw,100px);
+    color:var(--gold);
+    letter-spacing:5px;
 }
 
-.about-mark::before {
-    content: "";
-    position: absolute;
-    width: 75%;
-    height: 75%;
-    border: 1px solid rgba(216,189,131,.25);
-    border-radius: 50%;
+.about-mark:before {
+    content:"";
+    position:absolute;
+    width:75%;
+    height:75%;
+    border:1px solid rgba(216,189,131,.25);
+    border-radius:50%;
 }
 
 .about-text h3 {
-    font-family: Georgia,serif;
-    color: var(--gold);
-    font-size: 29px;
-    margin-bottom: 18px;
+    font-family:Georgia,serif;
+    color:var(--gold);
+    font-size:29px;
+    margin-bottom:16px;
 }
 
 .about-text p {
-    color: var(--muted);
-    margin-bottom: 15px;
+    color:var(--muted);
+    margin-bottom:14px;
 }
 
 .cards {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 22px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
 }
 
 .card {
-    background: linear-gradient(145deg,rgba(21,60,42,.75),rgba(7,28,20,.8));
-    border: 1px solid var(--border);
-    padding: 30px 25px;
-    min-height: 220px;
-    transition: .35s;
+    min-height:220px;
+    padding:28px 24px;
+    background:linear-gradient(145deg,rgba(21,60,42,.75),rgba(7,28,20,.8));
+    border:1px solid var(--border);
+    transition:.35s;
 }
 
 .card:hover {
-    transform: translateY(-8px);
-    border-color: var(--gold);
-    box-shadow: 0 15px 40px rgba(0,0,0,.2);
+    transform:translateY(-8px);
+    border-color:var(--gold);
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
 }
 
 .card .number {
-    color: var(--gold);
-    font-family: Georgia,serif;
-    font-size: 30px;
+    color:var(--gold);
+    font-family:Georgia,serif;
+    font-size:30px;
 }
 
 .card h3 {
-    font-family: Georgia,serif;
-    font-size: 22px;
-    margin: 15px 0 10px;
+    font-family:Georgia,serif;
+    font-size:22px;
+    margin:14px 0 10px;
 }
 
 .card p {
-    color: var(--muted);
-    font-size: 14px;
+    color:var(--muted);
+    font-size:14px;
 }
 
 .future {
-    text-align: center;
-    background: linear-gradient(135deg,#0b241a,#123d2b,#0b241a);
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
+    background:linear-gradient(135deg,#0b241a,#123d2b,#0b241a);
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+    text-align:center;
 }
 
 .future-inner {
-    max-width: 750px;
-    margin: auto;
+    max-width:750px;
+    margin:auto;
 }
 
 .future h2 {
-    font-family: Georgia,serif;
-    font-size: clamp(35px,6vw,55px);
-    color: var(--gold);
-    margin: 15px 0;
+    font-family:Georgia,serif;
+    color:var(--gold);
+    font-size:clamp(35px,6vw,55px);
+    margin:15px 0;
 }
 
 .future p {
-    color: var(--muted);
+    color:var(--muted);
 }
 
 .contact-box {
-    text-align: center;
-    border: 1px solid var(--border);
-    padding: 45px 20px;
-    background: rgba(18,61,43,.25);
+    text-align:center;
+    padding:45px 20px;
+    border:1px solid var(--border);
+    background:rgba(18,61,43,.25);
 }
 
 .contact-box h3 {
-    font-family: Georgia,serif;
-    font-size: 29px;
-    color: var(--gold);
-    margin-bottom: 12px;
+    font-family:Georgia,serif;
+    color:var(--gold);
+    font-size:29px;
+    margin-bottom:12px;
 }
 
 .contact-box p {
-    color: var(--muted);
+    color:var(--muted);
 }
 
 footer {
-    text-align: center;
-    padding: 28px 15px;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 12px;
+    text-align:center;
+    padding:28px 15px;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+    font-size:12px;
 }
 
 footer strong {
-    color: var(--gold);
+    color:var(--gold);
 }
 
 .reveal {
-    opacity: 0;
-    transform: translateY(25px);
-    transition: opacity .8s ease, transform .8s ease;
+    opacity:0;
+    transform:translateY(25px);
+    transition:.8s ease;
 }
 
 .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
+    opacity:1;
+    transform:translateY(0);
 }
 
 @media(max-width:800px) {
     nav {
-        display: none;
-        position: absolute;
-        top: 68px;
-        left: 0;
-        right: 0;
-        background: #071c14;
-        padding: 22px;
-        flex-direction: column;
-        border-bottom: 1px solid var(--border);
+        display:none;
+        position:absolute;
+        top:65px;
+        left:0;
+        right:0;
+        background:#071c14;
+        padding:22px;
+        flex-direction:column;
+        border-bottom:1px solid var(--border);
     }
 
     nav.open {
-        display: flex;
+        display:flex;
     }
 
     .menu-btn {
-        display: block;
+        display:block;
+        cursor:pointer;
     }
 
     .about-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns:1fr;
     }
 
     .cards {
-        grid-template-columns: 1fr;
+        grid-template-columns:1fr;
     }
 
     .section {
-        padding: 75px 7%;
+        padding:75px 7%;
     }
 }
 
 @media(prefers-reduced-motion:reduce) {
-    *, *::before, *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
+    *,*::before,*::after {
+        scroll-behavior:auto!important;
+        animation:none!important;
+        transition:none!important;
     }
 }
 </style>
@@ -413,7 +420,8 @@ footer strong {
     <div class="navbar">
         <a href="#home" class="logo">V<span>GOAT</span></a>
 
-        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <button class="menu-btn" id="menuBtn"
+        aria-label="Open navigation" aria-expanded="false">☰</button>
 
         <nav id="navMenu">
             <a href="#home">Home</a>
@@ -429,26 +437,34 @@ footer strong {
 <main>
 
 <section class="hero" id="home">
+
+    <div id="three-scene" aria-hidden="true"></div>
+
     <div class="hero-content reveal">
-        <div class="hero-label">The Personal Digital World of Vivek Poonia</div>
+        <div class="hero-label">
+            THE DIGITAL WORLD OF VIVEK POONIA
+        </div>
 
         <h1>VGOAT</h1>
 
         <h2>Think Beyond the Limits</h2>
 
         <p>
-            Welcome to my digital world — a place where creativity,
+            Welcome to my digital world — where creativity,
             technology, ideas and ambition come together.
         </p>
 
         <a href="#projects" class="btn primary">EXPLORE MY WORK</a>
         <a href="#about" class="btn">DISCOVER MY STORY</a>
     </div>
+
+    <div class="scroll-hint">SCROLL TO EXPLORE ↓</div>
 </section>
 
 <section class="section" id="about">
+
     <div class="section-heading reveal">
-        <span>Get to know me</span>
+        <span>GET TO KNOW ME</span>
         <h2>About Me</h2>
         <p>The person behind the VGOAT vision.</p>
     </div>
@@ -462,8 +478,8 @@ footer strong {
             <h3>Hello, I'm Vivek Poonia.</h3>
 
             <p>
-                Welcome to my personal portfolio. I am building my
-                digital identity through creativity, learning,
+                Welcome to my personal portfolio. I am building
+                my digital identity through creativity, learning,
                 technology and new ideas.
             </p>
 
@@ -481,8 +497,9 @@ footer strong {
 </section>
 
 <section class="section" id="projects">
+
     <div class="section-heading reveal">
-        <span>My digital creations</span>
+        <span>MY DIGITAL CREATIONS</span>
         <h2>My Projects & Websites</h2>
         <p>A growing collection of my digital work.</p>
     </div>
@@ -491,35 +508,27 @@ footer strong {
         <article class="card">
             <div class="number">01</div>
             <h3>My Websites</h3>
-            <p>
-                A collection of websites designed and developed
-                by Vivek Poonia.
-            </p>
+            <p>Websites designed and developed by Vivek Poonia.</p>
         </article>
 
         <article class="card">
             <div class="number">02</div>
             <h3>My Applications</h3>
-            <p>
-                Digital tools and application ideas that I develop
-                and explore.
-            </p>
+            <p>Digital tools and application ideas that I develop and explore.</p>
         </article>
 
         <article class="card">
             <div class="number">03</div>
             <h3>Upcoming Projects</h3>
-            <p>
-                New ideas and future projects that will become
-                part of the VGOAT journey.
-            </p>
+            <p>New ideas and future projects in the VGOAT journey.</p>
         </article>
     </div>
 </section>
 
 <section class="section" id="achievements">
+
     <div class="section-heading reveal">
-        <span>My progress</span>
+        <span>MY PROGRESS</span>
         <h2>Achievements</h2>
         <p>A space to showcase real milestones and accomplishments.</p>
     </div>
@@ -528,28 +537,19 @@ footer strong {
         <article class="card">
             <div class="number">01</div>
             <h3>Learning</h3>
-            <p>
-                Skills, knowledge and subjects I have learned.
-                Details coming soon.
-            </p>
+            <p>Skills and knowledge I have learned. Details coming soon.</p>
         </article>
 
         <article class="card">
             <div class="number">02</div>
             <h3>Milestones</h3>
-            <p>
-                Important milestones from my personal and
-                professional journey.
-            </p>
+            <p>Important milestones from my personal journey.</p>
         </article>
 
         <article class="card">
             <div class="number">03</div>
             <h3>Recognition</h3>
-            <p>
-                Certificates, awards and recognition will be
-                showcased here when added.
-            </p>
+            <p>Certificates and awards will be showcased here when added.</p>
         </article>
     </div>
 </section>
@@ -557,22 +557,25 @@ footer strong {
 <section class="future" id="future">
     <div class="section" style="padding-top:90px;padding-bottom:90px">
         <div class="future-inner reveal">
-            <span class="hero-label">Beyond today</span>
+            <span class="hero-label">BEYOND TODAY</span>
             <h2>The Future Vision</h2>
+
             <p>
                 VGOAT is more than a website. It is a growing
                 digital identity. My vision is to keep learning,
                 building innovative projects and exploring new
                 possibilities in technology.
             </p>
+
             <a href="#contact" class="btn">BE PART OF THE JOURNEY</a>
         </div>
     </div>
 </section>
 
 <section class="section" id="contact">
+
     <div class="section-heading reveal">
-        <span>Let's connect</span>
+        <span>LET'S CONNECT</span>
         <h2>Contact Me</h2>
         <p>Have an idea, question or opportunity?</p>
     </div>
@@ -580,7 +583,6 @@ footer strong {
     <div class="contact-box reveal">
         <h3>Let's Create Something Great.</h3>
         <p>Contact information will be added here.</p>
-        <!-- Add your real email and social links here later. -->
     </div>
 </section>
 
@@ -596,8 +598,8 @@ const menuBtn = document.getElementById("menuBtn");
 const navMenu = document.getElementById("navMenu");
 
 menuBtn.addEventListener("click", () => {
-    const isOpen = navMenu.classList.toggle("open");
-    menuBtn.setAttribute("aria-expanded", String(isOpen));
+    const open = navMenu.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(open));
 });
 
 navMenu.querySelectorAll("a").forEach(link => {
@@ -607,7 +609,8 @@ navMenu.querySelectorAll("a").forEach(link => {
     });
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 
 const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
@@ -616,11 +619,222 @@ const observer = new IntersectionObserver(entries => {
             observer.unobserve(entry.target);
         }
     });
-}, { threshold: 0.12 });
+}, {threshold:0.12});
 
-document.querySelectorAll(".reveal").forEach(element => {
-    observer.observe(element);
+document.querySelectorAll(".reveal").forEach(el => {
+    observer.observe(el);
 });
+</script>
+
+<!-- REAL 3D ENVIRONMENT -->
+<script type="module">
+import * as THREE from
+"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
+
+const container = document.getElementById("three-scene");
+
+if (container) {
+
+    const scene = new THREE.Scene();
+
+    const camera = new THREE.PerspectiveCamera(
+        42,
+        container.clientWidth / container.clientHeight,
+        0.1,
+        100
+    );
+
+    camera.position.set(0, 0, 10);
+
+    const renderer = new THREE.WebGLRenderer({
+        alpha:true,
+        antialias:true
+    });
+
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+    renderer.setSize(container.clientWidth,container.clientHeight);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.3;
+
+    container.appendChild(renderer.domElement);
+
+    // Lighting
+    scene.add(new THREE.AmbientLight(0xffffff,1.1));
+
+    const goldLight = new THREE.PointLight(0xffd78a,100,30);
+    goldLight.position.set(3,4,5);
+    scene.add(goldLight);
+
+    const greenLight = new THREE.PointLight(0x16865a,90,30);
+    greenLight.position.set(-4,-2,3);
+    scene.add(greenLight);
+
+    const group = new THREE.Group();
+    scene.add(group);
+
+    const goldMaterial = new THREE.MeshStandardMaterial({
+        color:0xd8bd83,
+        metalness:0.85,
+        roughness:0.22
+    });
+
+    // Build a geometric 3D V sculpture
+    function makeTube(points,radius,material) {
+        const curve = new THREE.CatmullRomCurve3(
+            points.map(p => new THREE.Vector3(...p))
+        );
+
+        const geometry = new THREE.TubeGeometry(
+            curve,80,radius,16,false
+        );
+
+        return new THREE.Mesh(geometry,material);
+    }
+
+    const leftArm = makeTube([
+        [-1.25,1.35,0],
+        [-1.05,0.7,0],
+        [-0.55,-0.45,0],
+        [0,-1.25,0]
+    ],0.095,goldMaterial);
+
+    const rightArm = makeTube([
+        [1.25,1.35,0],
+        [1.05,0.7,0],
+        [0.55,-0.45,0],
+        [0,-1.25,0]
+    ],0.095,goldMaterial);
+
+    const crossbar = makeTube([
+        [-0.68,0.05,0.05],
+        [0,0.05,0.05],
+        [0.68,0.05,0.05]
+    ],0.065,goldMaterial);
+
+    group.add(leftArm,rightArm,crossbar);
+
+    // Gold orbital rings
+    const ringMaterial = new THREE.MeshStandardMaterial({
+        color:0xb99a60,
+        metalness:0.9,
+        roughness:0.25
+    });
+
+    const ring1 = new THREE.Mesh(
+        new THREE.TorusGeometry(2.05,0.018,12,160),
+        ringMaterial
+    );
+
+    const ring2 = new THREE.Mesh(
+        new THREE.TorusGeometry(2.35,0.012,12,160),
+        ringMaterial
+    );
+
+    ring1.rotation.x = 1.1;
+    ring1.rotation.y = 0.3;
+
+    ring2.rotation.x = -0.8;
+    ring2.rotation.y = 0.6;
+
+    group.add(ring1,ring2);
+
+    // Floating golden particles
+    const particleCount = 260;
+    const positions = new Float32Array(particleCount*3);
+
+    for(let i=0;i<particleCount;i++) {
+        positions[i*3] = (Math.random()-0.5)*11;
+        positions[i*3+1] = (Math.random()-0.5)*8;
+        positions[i*3+2] = (Math.random()-0.5)*5;
+    }
+
+    const particleGeometry = new THREE.BufferGeometry();
+    particleGeometry.setAttribute(
+        "position",
+        new THREE.BufferAttribute(positions,3)
+    );
+
+    const particleMaterial = new THREE.PointsMaterial({
+        color:0xd8bd83,
+        size:0.025,
+        transparent:true,
+        opacity:0.7
+    });
+
+    const particles = new THREE.Points(
+        particleGeometry,
+        particleMaterial
+    );
+
+    scene.add(particles);
+
+    // Mouse interaction
+    let targetX = 0;
+    let targetY = 0;
+
+    container.addEventListener("pointermove",e => {
+        const rect = container.getBoundingClientRect();
+
+        targetY = ((e.clientX-rect.left)/rect.width-0.5)*0.6;
+        targetX = ((e.clientY-rect.top)/rect.height-0.5)*0.4;
+    });
+
+    container.addEventListener("pointerleave",() => {
+        targetX = 0;
+        targetY = 0;
+    });
+
+    // Animation
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    let frameId;
+
+    function animate() {
+        frameId = requestAnimationFrame(animate);
+
+        if(!reducedMotion) {
+            group.rotation.y += 0.0025;
+            group.rotation.x += 0.0007;
+
+            ring1.rotation.z += 0.002;
+            ring2.rotation.z -= 0.0015;
+
+            particles.rotation.y += 0.0005;
+        }
+
+        group.rotation.y += (targetY-group.rotation.y)*0.012;
+        group.rotation.x += (targetX-group.rotation.x)*0.012;
+
+        renderer.render(scene,camera);
+    }
+
+    animate();
+
+    // Responsive resizing
+    const resizeObserver = new ResizeObserver(() => {
+        const width = container.clientWidth;
+        const height = container.clientHeight;
+
+        if(!width || !height) return;
+
+        camera.aspect = width/height;
+        camera.updateProjectionMatrix();
+
+        renderer.setSize(width,height);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+    });
+
+    resizeObserver.observe(container);
+
+    window.addEventListener("pagehide",() => {
+        cancelAnimationFrame(frameId);
+        resizeObserver.disconnect();
+        renderer.dispose();
+    },{once:true});
+}
 </script>
 
 </body>
