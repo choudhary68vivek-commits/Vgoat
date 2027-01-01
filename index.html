@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#eee9dd">
 <title>VGOAT | Vivek Poonia</title>
-<meta name="description" content="VGOAT — Think Beyond the Limits. The digital portfolio of Vivek Poonia.">
+<meta name="description" content="VGOAT — Think Beyond the Limits. The personal portfolio of Vivek Poonia.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -23,18 +24,17 @@
 
 * {box-sizing:border-box;margin:0;padding:0}
 html {scroll-behavior:smooth}
-
 body {
   background:var(--ivory);
   color:var(--dark);
   font-family:'DM Sans',sans-serif;
   overflow-x:hidden;
 }
-
 a {color:inherit;text-decoration:none}
+button {font:inherit}
 ::selection {background:var(--gold);color:white}
 
-/* LOADING SCREEN */
+/* LOADER */
 
 .loader {
   position:fixed;
@@ -47,19 +47,12 @@ a {color:inherit;text-decoration:none}
   background:var(--ivory);
   transition:opacity .8s,visibility .8s;
 }
-
-.loader.hide {
-  opacity:0;
-  visibility:hidden;
-}
-
+.loader.hide {opacity:0;visibility:hidden}
 .loader-logo {
   font:500 65px 'Cormorant Garamond',serif;
   letter-spacing:8px;
   color:var(--gold);
-  animation:pulse 1.5s infinite alternate;
 }
-
 .loader-line {
   width:130px;
   height:1px;
@@ -67,7 +60,6 @@ a {color:inherit;text-decoration:none}
   margin-top:20px;
   overflow:hidden;
 }
-
 .loader-line:after {
   content:"";
   display:block;
@@ -76,25 +68,18 @@ a {color:inherit;text-decoration:none}
   background:var(--gold);
   animation:loading 1.1s infinite;
 }
-
 .loader p {
   font-size:9px;
   letter-spacing:4px;
   margin-top:18px;
   color:#8c806b;
 }
-
 @keyframes loading {
   from {transform:translateX(-100%)}
   to {transform:translateX(300%)}
 }
 
-@keyframes pulse {
-  from {opacity:.6}
-  to {opacity:1}
-}
-
-/* SCROLL PROGRESS */
+/* SCROLL BAR */
 
 .scroll-progress {
   position:fixed;
@@ -114,11 +99,10 @@ header {
   left:0;
   width:100%;
   z-index:100;
-  background:rgba(238,233,221,.9);
+  background:rgba(238,233,221,.92);
   backdrop-filter:blur(18px);
   border-bottom:1px solid var(--line);
 }
-
 .navbar {
   max-width:1450px;
   margin:auto;
@@ -127,19 +111,16 @@ header {
   justify-content:space-between;
   align-items:center;
 }
-
 .logo {
   font:700 29px 'Cormorant Garamond',serif;
   letter-spacing:4px;
   color:var(--gold);
 }
-
 .nav-links {
   display:flex;
   gap:30px;
   align-items:center;
 }
-
 .nav-links a {
   font-size:10px;
   letter-spacing:1.5px;
@@ -149,9 +130,7 @@ header {
   position:relative;
   padding:7px 0;
 }
-
 .nav-links a:hover {color:var(--gold)}
-
 .nav-links a:after {
   content:"";
   position:absolute;
@@ -162,10 +141,8 @@ header {
   background:var(--gold);
   transition:.3s;
 }
-
 .nav-links a:hover:after,
 .nav-links a.active:after {width:100%}
-
 .menu-button {
   display:none;
   padding:8px 12px;
@@ -188,7 +165,6 @@ header {
     radial-gradient(ellipse at 50% 30%,#fffdf8,transparent 65%),
     linear-gradient(180deg,#f5f1e8,#e6dfd0);
 }
-
 .hero:before {
   content:"";
   position:absolute;
@@ -198,7 +174,6 @@ header {
     radial-gradient(ellipse at 0% 75%,#c7b99b55,transparent 35%),
     radial-gradient(ellipse at 100% 75%,#c7b99b55,transparent 35%);
 }
-
 .hero:after {
   content:"";
   position:absolute;
@@ -209,14 +184,12 @@ header {
   transform:translateX(-50%);
   background:linear-gradient(90deg,transparent,var(--gold),transparent);
 }
-
 .eyebrow {
   font-size:10px;
   color:var(--gold);
   letter-spacing:5px;
   text-transform:uppercase;
 }
-
 .hero h1 {
   font:500 clamp(65px,10vw,130px)/1 'Cormorant Garamond',serif;
   letter-spacing:7px;
@@ -226,12 +199,10 @@ header {
   -webkit-background-clip:text;
   -webkit-text-fill-color:transparent;
 }
-
 .hero h2 {
   font:500 clamp(18px,3vw,27px) 'Cormorant Garamond',serif;
   letter-spacing:4px;
 }
-
 .hero-description {
   color:var(--muted);
   font-size:13px;
@@ -247,7 +218,6 @@ header {
   perspective:1500px;
   z-index:2;
 }
-
 .workstation {
   width:100%;
   position:relative;
@@ -255,7 +225,6 @@ header {
   transform:rotateX(2deg);
   transition:transform .18s ease-out;
 }
-
 .monitor {
   width:75%;
   max-width:780px;
@@ -264,7 +233,6 @@ header {
   transform:translateZ(40px);
   transform-style:preserve-3d;
 }
-
 .monitor-frame {
   padding:11px 11px 17px;
   background:linear-gradient(120deg,#3a3933,#9e927c,#36352f);
@@ -272,7 +240,6 @@ header {
   box-shadow:0 28px 45px #51452c33,inset 0 1px 2px #fff8;
   position:relative;
 }
-
 .monitor-frame:before {
   content:"";
   position:absolute;
@@ -284,7 +251,6 @@ header {
   background:#b5a47f;
   border-radius:50%;
 }
-
 .monitor-screen {
   height:clamp(220px,38vw,420px);
   background:#f8f5ed;
@@ -292,7 +258,6 @@ header {
   overflow:hidden;
   position:relative;
 }
-
 .screen-showcase {
   width:100%;
   height:100%;
@@ -303,14 +268,12 @@ header {
   overflow:hidden;
   background:radial-gradient(circle at 50% 45%,#fffdf8 0%,#eee5d4 55%,#d9cbb3 100%);
 }
-
 .screen-content {
   position:relative;
   z-index:2;
   text-align:center;
   padding:15px;
 }
-
 .screen-content span,
 .screen-content small {
   display:block;
@@ -318,7 +281,6 @@ header {
   font-size:clamp(7px,.8vw,10px);
   letter-spacing:3px;
 }
-
 .screen-content strong {
   display:block;
   font:500 clamp(48px,8vw,100px)/1 'Cormorant Garamond',serif;
@@ -326,19 +288,16 @@ header {
   color:var(--gold);
   margin:14px 0 8px;
 }
-
 .screen-content p {
   font:italic 500 clamp(14px,2vw,22px) 'Cormorant Garamond',serif;
   color:#5e5548;
 }
-
 .screen-line {
   width:65px;
   height:1px;
   background:var(--gold);
   margin:18px auto;
 }
-
 .screen-orbit {
   position:absolute;
   width:min(65%,330px);
@@ -348,18 +307,15 @@ header {
   pointer-events:none;
   animation:orbit 8s ease-in-out infinite alternate;
 }
-
 .orbit-two {
   width:min(82%,420px);
   border-color:#a9824225;
   animation-delay:-4s;
 }
-
 @keyframes orbit {
   from {transform:scale(.94) rotate(0deg)}
   to {transform:scale(1.06) rotate(18deg)}
 }
-
 .monitor-brand {
   text-align:center;
   font:500 11px 'Cormorant Garamond',serif;
@@ -367,7 +323,6 @@ header {
   letter-spacing:3px;
   padding-top:7px;
 }
-
 .monitor-stand {
   width:19%;
   height:85px;
@@ -376,7 +331,6 @@ header {
   clip-path:polygon(32% 0,68% 0,85% 85%,100% 100%,0 100%,15% 85%);
   transform:translateZ(15px);
 }
-
 .monitor-base {
   width:35%;
   height:17px;
@@ -385,9 +339,6 @@ header {
   background:linear-gradient(90deg,#94866e,#f4e8d2,#96886e);
   box-shadow:0 12px 15px #4b3d2833;
 }
-
-/* DESK */
-
 .desk {
   position:relative;
   width:100%;
@@ -399,7 +350,6 @@ header {
   transform:rotateX(4deg);
   transform-origin:top;
 }
-
 .desk:after {
   content:"";
   position:absolute;
@@ -409,7 +359,6 @@ header {
   height:9px;
   background:#a6967d;
 }
-
 .desk-items {
   position:absolute;
   width:100%;
@@ -421,7 +370,6 @@ header {
   z-index:5;
   transform:translateZ(50px);
 }
-
 .keyboard {
   width:34%;
   height:34px;
@@ -434,13 +382,11 @@ header {
   box-shadow:0 8px 12px #4e402a33;
   transform:perspective(200px) rotateX(18deg);
 }
-
 .key {
   background:linear-gradient(#f8f2e6,#c9bda6);
   border-radius:2px;
   box-shadow:0 1px 1px #6b604d;
 }
-
 .mouse {
   width:24px;
   height:39px;
@@ -450,7 +396,6 @@ header {
   position:relative;
   transform:rotateX(15deg);
 }
-
 .mouse:before {
   content:"";
   position:absolute;
@@ -460,7 +405,6 @@ header {
   height:13px;
   background:#9a8b71;
 }
-
 .desk-decoration {
   position:absolute;
   bottom:12px;
@@ -470,16 +414,12 @@ header {
   letter-spacing:2px;
   z-index:5;
 }
-
 .hero-note {
   margin-top:25px;
   font-size:9px;
   letter-spacing:3px;
   color:var(--gold);
 }
-
-/* BUTTONS */
-
 .gold-button {
   display:inline-block;
   margin-top:25px;
@@ -490,109 +430,145 @@ header {
   letter-spacing:2px;
   transition:.3s;
 }
-
 .gold-button:hover {
   background:#73532b;
   transform:translateY(-3px);
 }
 
-/* SECTIONS */
+/* ABOUT - ATHLETE PHOTOGRAPH */
+
+.about-journey {
+  min-height:760px;
+  padding:110px 7%;
+  display:grid;
+  grid-template-columns:.95fr 1.05fr;
+  align-items:center;
+  gap:65px;
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 10% 45%,#e9dfcb 0%,transparent 55%),
+    linear-gradient(120deg,#faf8f2,#f0eadf);
+}
+.journey-image {
+  min-height:590px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:radial-gradient(circle,#fffdf8 0%,#e8dfcf 75%);
+  border-radius:48% 48% 8px 8px;
+}
+.journey-image:before {
+  content:"";
+  position:absolute;
+  inset:7%;
+  border:1px solid #b18a4b;
+  border-radius:50%;
+  opacity:.7;
+}
+.journey-circle {
+  position:absolute;
+  width:85%;
+  aspect-ratio:1;
+  border:1px solid #b18a4b;
+  border-radius:50%;
+  opacity:.4;
+}
+.journey-image img {
+  position:relative;
+  z-index:2;
+  width:100%;
+  height:590px;
+  object-fit:contain;
+  object-position:center bottom;
+  filter:contrast(1.03);
+}
+.journey-image-label {
+  position:absolute;
+  bottom:22px;
+  left:0;
+  right:0;
+  z-index:3;
+  text-align:center;
+  color:#8b6835;
+  font-size:9px;
+  letter-spacing:2px;
+  padding:0 8px;
+}
+.journey-content {max-width:650px}
+.journey-kicker {
+  display:inline-block;
+  color:#a47a3c;
+  font-size:11px;
+  letter-spacing:4px;
+  margin-bottom:20px;
+}
+.journey-content h2 {
+  font:500 clamp(42px,5vw,67px)/1.08 'Cormorant Garamond',serif;
+  color:#29271f;
+  margin-bottom:22px;
+}
+.journey-content h2 em {
+  display:block;
+  color:#a77a3c;
+  font-weight:500;
+}
+.journey-content h3 {
+  font:600 31px 'Cormorant Garamond',serif;
+  margin-bottom:4px;
+}
+.journey-content h4 {
+  font:500 19px 'Cormorant Garamond',serif;
+  color:#a77a3c;
+  margin-bottom:24px;
+}
+.journey-content p {
+  color:#625e55;
+  font-size:13px;
+  line-height:1.85;
+  margin-bottom:15px;
+}
+.journey-content blockquote {
+  margin-top:25px;
+  padding:12px 20px;
+  border-left:2px solid #b18a4b;
+  color:#98713d;
+  font:italic 500 23px/1.4 'Cormorant Garamond',serif;
+}
+.journey-signature {
+  margin-top:30px;
+  color:#a47a3c;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+}
+
+/* GENERAL SECTIONS */
 
 .section {
   max-width:1250px;
   margin:auto;
   padding:105px 7%;
 }
-
 .section-heading {
   text-align:center;
   margin-bottom:50px;
 }
-
 .section-heading span {
   color:var(--gold);
   font-size:10px;
   letter-spacing:4px;
 }
-
 .section-heading h2 {
   font:500 clamp(40px,6vw,65px) 'Cormorant Garamond',serif;
   margin-top:10px;
 }
-
 .section-heading p {
   font-size:13px;
   color:var(--muted);
   margin-top:10px;
-}
-
-/* ABOUT */
-
-.about-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:55px;
-}
-
-.about-art {
-  min-height:350px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  position:relative;
-  background:linear-gradient(135deg,#dfd5c1,#f8f3e8);
-  border:1px solid var(--line);
-  overflow:hidden;
-}
-
-.about-art:before,
-.about-art:after {
-  content:"";
-  position:absolute;
-  width:260px;
-  height:260px;
-  border:1px solid var(--gold);
-  border-radius:50%;
-}
-
-.about-art:after {
-  width:190px;
-  height:190px;
-}
-
-.about-art strong {
-  z-index:2;
-  font:500 75px 'Cormorant Garamond',serif;
-  color:var(--gold);
-  letter-spacing:5px;
-}
-
-.about-copy h3 {
-  font:500 38px 'Cormorant Garamond',serif;
-  margin-bottom:20px;
-}
-
-.about-copy p {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.8;
-  margin-bottom:15px;
-}
-
-.about-quote {
-  margin:25px 0;
-  padding:18px 22px;
-  border-left:2px solid var(--gold);
-  color:#92713e;
-  font:italic 500 24px/1.5 'Cormorant Garamond',serif;
-  background:linear-gradient(90deg,#e7decc88,transparent);
-}
-
-.about-signature {
-  color:var(--gold)!important;
-  font-weight:700;
-  letter-spacing:1.5px;
 }
 
 /* PROJECTS */
@@ -602,7 +578,6 @@ header {
   grid-template-columns:repeat(3,1fr);
   gap:24px;
 }
-
 .project-card {
   position:relative;
   overflow:hidden;
@@ -611,12 +586,10 @@ header {
   transform-style:preserve-3d;
   transition:transform .45s ease,box-shadow .45s ease;
 }
-
 .project-card:hover {
   transform:translateY(-10px);
   box-shadow:0 24px 48px #59482b20;
 }
-
 .project-art {
   height:205px;
   position:relative;
@@ -626,7 +599,6 @@ header {
   justify-content:center;
   color:white;
 }
-
 .project-art:before,
 .project-art:after {
   content:"";
@@ -639,26 +611,21 @@ header {
   bottom:-105px;
   transition:transform .6s ease;
 }
-
 .project-art:after {
   width:135px;
   height:135px;
   right:-18px;
   bottom:-76px;
 }
-
 .project-card:hover .project-art:before {
   transform:scale(1.25) rotate(25deg);
 }
-
 .project-card:hover .project-art:after {
   transform:scale(1.35) rotate(-20deg);
 }
-
 .art-one {background:linear-gradient(135deg,#344c3b,#829077 65%,#c0b28e)}
 .art-two {background:linear-gradient(135deg,#315b62,#7c9d98 65%,#c5c1a9)}
 .art-three {background:linear-gradient(135deg,#383443,#776b79 65%,#b4a58e)}
-
 .project-number {
   position:absolute;
   top:17px;
@@ -667,7 +634,6 @@ header {
   letter-spacing:2px;
   color:#fff9;
 }
-
 .project-art-mark {
   position:relative;
   z-index:1;
@@ -675,36 +641,30 @@ header {
   letter-spacing:5px;
   color:white;
 }
-
 .art-caption {
   position:absolute;
   left:20px;
   bottom:17px;
   font-size:8px;
   letter-spacing:2px;
-  color:#fffC;
+  color:#fffc;
 }
-
 .project-info {padding:25px 24px 27px}
-
 .project-info small {
   color:var(--gold);
   font-size:9px;
   letter-spacing:2px;
 }
-
 .project-info h3 {
   font:500 29px 'Cormorant Garamond',serif;
   margin:8px 0;
 }
-
 .project-info p {
   color:var(--muted);
   font-size:12px;
   line-height:1.8;
   min-height:66px;
 }
-
 .project-status {
   display:inline-flex;
   align-items:center;
@@ -716,14 +676,12 @@ header {
   font-size:8px;
   letter-spacing:1.3px;
 }
-
 .project-status i {
   width:6px;
   height:6px;
   border-radius:50%;
   background:var(--gold);
 }
-
 .projects-note,
 .achievement-note {
   margin:30px auto 0;
@@ -734,14 +692,13 @@ header {
   line-height:1.8;
 }
 
-/* ACHIEVEMENTS */
+/* MILESTONES */
 
 .achievement-grid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:20px;
 }
-
 .achievement {
   padding:35px 20px;
   text-align:center;
@@ -749,49 +706,42 @@ header {
   border:1px solid var(--line);
   transition:.35s;
 }
-
 .achievement:hover {
   transform:translateY(-7px);
   box-shadow:0 18px 35px #59482b16;
 }
-
 .achievement-icon {
   color:var(--gold);
   font-size:23px;
   margin-bottom:10px;
 }
-
 .achievement strong {
   display:block;
   color:var(--gold);
   font:500 42px 'Cormorant Garamond',serif;
 }
-
 .achievement h3 {
   font:500 22px 'Cormorant Garamond',serif;
   margin:10px 0;
 }
-
 .achievement p {
   color:var(--muted);
   font-size:12px;
   line-height:1.7;
 }
 
-/* FUTURE */
+/* FUTURE VISION */
 
 .future {
   padding:100px 7%;
   text-align:center;
   background:linear-gradient(120deg,#ded3be,#f7f2e8,#d8cbb5);
 }
-
 .future h2 {
   font:500 clamp(40px,6vw,65px) 'Cormorant Garamond',serif;
   color:#806235;
   margin:15px 0;
 }
-
 .future p {
   max-width:650px;
   margin:auto;
@@ -810,7 +760,6 @@ header {
     var(--cream);
   border:1px solid var(--line);
 }
-
 .contact-emblem {
   width:52px;
   height:52px;
@@ -822,27 +771,21 @@ header {
   color:var(--gold);
   font:500 28px 'Cormorant Garamond',serif;
 }
-
 .contact-kicker {
   color:var(--gold);
   font-size:9px;
   letter-spacing:3px;
 }
-
 .contact-box h3 {
   font:500 38px 'Cormorant Garamond',serif;
   margin-top:12px;
 }
-
 .contact-box p {
   color:var(--muted);
   font-size:13px;
   margin-top:12px;
 }
-
-.contact-detail {
-  font-size:11px!important;
-}
+.contact-detail {font-size:11px!important}
 
 /* FOOTER */
 
@@ -855,7 +798,6 @@ footer {
   font-size:11px;
   line-height:2;
 }
-
 footer strong {color:var(--gold)}
 
 /* BACK TO TOP */
@@ -880,21 +822,19 @@ footer strong {color:var(--gold)}
   transition:.3s;
   box-shadow:0 8px 25px #59482b18;
 }
-
 .back-to-top.show {
   opacity:1;
   visibility:visible;
   transform:translateY(0);
 }
 
-/* SCROLL REVEAL */
+/* REVEAL ANIMATION */
 
 .reveal {
   opacity:0;
   transform:translateY(25px);
   transition:opacity .8s,transform .8s;
 }
-
 .reveal.visible {
   opacity:1;
   transform:translateY(0);
@@ -902,7 +842,7 @@ footer strong {color:var(--gold)}
 
 /* RESPONSIVE */
 
-@media(max-width:800px) {
+@media(max-width:850px) {
   .nav-links {
     display:none;
     position:absolute;
@@ -914,17 +854,23 @@ footer strong {color:var(--gold)}
     flex-direction:column;
     border-bottom:1px solid var(--line);
   }
-
   .nav-links.open {display:flex}
   .menu-button {display:block}
 
   .monitor {width:92%}
   .monitor-screen {height:300px}
 
-  .about-grid {grid-template-columns:1fr}
+  .about-journey {
+    grid-template-columns:1fr;
+    padding:75px 6%;
+    gap:40px;
+  }
+  .journey-image {min-height:450px}
+  .journey-image img {height:450px}
+  .journey-content {max-width:100%}
+
   .projects-grid,
   .achievement-grid {grid-template-columns:1fr}
-
   .desk-items {gap:15px}
   .keyboard {width:45%}
   .section {padding:75px 7%}
@@ -934,7 +880,6 @@ footer strong {color:var(--gold)}
 @media(max-width:480px) {
   .navbar {padding:14px 5%}
   .logo {font-size:26px}
-
   .hero {padding-top:125px}
   .hero h1 {letter-spacing:4px}
 
@@ -948,6 +893,9 @@ footer strong {color:var(--gold)}
   .mouse {width:19px;height:30px}
   .hero-note {font-size:8px;letter-spacing:2px}
 
+  .journey-image {min-height:360px}
+  .journey-image img {height:360px}
+  .journey-content h2 {font-size:43px}
   .project-info {padding:22px}
   .project-art {height:175px}
   .back-to-top {right:14px;bottom:14px}
@@ -961,7 +909,6 @@ footer strong {color:var(--gold)}
     animation:none!important;
     transition:none!important;
   }
-
   .reveal {
     opacity:1;
     transform:none;
@@ -974,7 +921,7 @@ footer strong {color:var(--gold)}
 
 <div class="scroll-progress" id="scrollProgress"></div>
 
-<!-- LOADING -->
+<!-- LOADER -->
 
 <div class="loader" id="loader">
   <div class="loader-logo">VGOAT</div>
@@ -986,7 +933,6 @@ footer strong {color:var(--gold)}
 
 <header>
   <div class="navbar">
-
     <a href="#home" class="logo">VGOAT</a>
 
     <button class="menu-button" id="menuButton"
@@ -1000,13 +946,12 @@ footer strong {color:var(--gold)}
       <a href="#future">Vision</a>
       <a href="#contact">Contact</a>
     </nav>
-
   </div>
 </header>
 
 <main>
 
-<!-- HERO -->
+<!-- HOME -->
 
 <section class="hero" id="home">
 
@@ -1014,27 +959,21 @@ footer strong {color:var(--gold)}
     <div class="eyebrow">THE DIGITAL WORLD OF VIVEK POONIA</div>
     <h1>VGOAT</h1>
     <h2>THINK BEYOND THE LIMITS</h2>
-
     <p class="hero-description">
       Creativity · Technology · Ideas · Innovation
     </p>
   </div>
 
-  <!-- 3D WORKSTATION -->
-
   <div class="workstation-area" id="workstationArea">
-
     <div class="workstation" id="workstation">
 
       <div class="monitor">
-
         <div class="monitor-frame">
 
           <div class="monitor-screen">
-
             <div class="screen-showcase">
 
-              <div class="screen-orbit orbit-one"></div>
+              <div class="screen-orbit"></div>
               <div class="screen-orbit orbit-two"></div>
 
               <div class="screen-content">
@@ -1046,24 +985,19 @@ footer strong {color:var(--gold)}
               </div>
 
             </div>
-
           </div>
 
           <div class="monitor-brand">VGOAT DIGITAL STUDIO</div>
-
         </div>
 
         <div class="monitor-stand"></div>
         <div class="monitor-base"></div>
-
       </div>
 
       <div class="desk">
-
         <div class="desk-decoration">VGOAT</div>
 
         <div class="desk-items">
-
           <div class="keyboard" aria-hidden="true">
             <span class="key"></span><span class="key"></span>
             <span class="key"></span><span class="key"></span>
@@ -1078,83 +1012,92 @@ footer strong {color:var(--gold)}
             <span class="key"></span><span class="key"></span>
             <span class="key"></span><span class="key"></span>
           </div>
-
           <div class="mouse" aria-hidden="true"></div>
-
         </div>
-
       </div>
 
     </div>
-
   </div>
 
-  <div class="hero-note">
-    DESIGNED TO THINK BEYOND THE LIMITS
-  </div>
-
+  <div class="hero-note">DESIGNED TO THINK BEYOND THE LIMITS</div>
   <a href="#projects" class="gold-button">EXPLORE MY CREATIONS</a>
 
 </section>
 
-<!-- ABOUT -->
+<!-- ABOUT ME: YOUR ATHLETE PHOTO -->
 
-<section class="section" id="about">
+<section class="about-journey" id="about">
 
-  <div class="section-heading reveal">
-    <span>THE PERSON BEHIND THE BRAND</span>
-    <h2>About Me</h2>
-    <p>Discover the story behind VGOAT.</p>
-  </div>
+  <div class="journey-image reveal">
 
-  <div class="about-grid reveal">
+    <div class="journey-circle"></div>
 
-    <div class="about-art">
-      <strong>VGOAT</strong>
+    <img
+      src="assets/vivek-athlete.jpg"
+      alt="Vivek Poonia during his athletic journey"
+      loading="lazy"
+    >
+
+    <div class="journey-image-label">
+      DISCIPLINE · DEDICATION · DETERMINATION
     </div>
 
-    <div class="about-copy">
+  </div>
 
-      <h3>I'm Vivek Poonia — an athlete by experience, a creator by passion.</h3>
+  <div class="journey-content reveal">
 
-      <p>
-        My journey began in the world of sports. Being an athlete taught me
-        discipline, dedication, patience, mental strength, and the courage
-        to keep moving forward when challenges seemed difficult.
-      </p>
+    <span class="journey-kicker">MY JOURNEY</span>
 
-      <p>
-        Sports shaped my mindset and taught me that winners are not made
-        in a day. They are built through consistency, determination, and
-        the willingness to keep improving.
-      </p>
+    <h2>
+      From the Playing Field
+      <em>to the Digital World.</em>
+    </h2>
 
-      <p>
-        Today, I'm bringing that same mindset into the world of technology.
-        I'm exploring coding, website development, and digital creativity,
-        turning my ideas into real digital experiences.
-      </p>
+    <h3>I'm Vivek Poonia.</h3>
 
-      <p>
-        From the discipline of the playing field to the creativity of the
-        digital world, my journey continues with one ambition: to learn,
-        build, improve, and create something meaningful.
-      </p>
+    <h4>An athlete by experience, a creator by passion.</h4>
 
-      <blockquote class="about-quote">
-        "I'm not starting from zero. I'm starting with experience,
-        discipline, and a vision."
-      </blockquote>
+    <p>
+      My journey began in the world of sports, where I learned
+      that success is never achieved overnight. Being an athlete
+      taught me discipline, dedication, patience, mental strength,
+      and the courage to keep moving forward even when challenges
+      seem difficult.
+    </p>
 
-      <p class="about-signature">VGOAT — Think Beyond the Limits.</p>
+    <p>
+      Sports shaped my mindset and taught me that winners are
+      not made in a day. They are built through consistency
+      and determination.
+    </p>
 
+    <p>
+      Today, I'm bringing that same mindset into the world of
+      technology. I'm exploring coding, website development,
+      and digital creativity, turning my ideas into real
+      digital experiences.
+    </p>
+
+    <p>
+      From the discipline of the playing field to the creativity
+      of the digital world, my journey continues with one ambition
+      — to learn, build, improve, and create something meaningful.
+    </p>
+
+    <blockquote>
+      "I'm not starting from zero. I'm starting with experience,
+      discipline, and a vision."
+    </blockquote>
+
+    <div class="journey-signature">
+      VGOAT — Think Beyond the Limits.
     </div>
 
   </div>
 
 </section>
 
-<!-- PROJECTS -->
+<!-- MY CREATIONS -->
 
 <section class="section" id="projects">
 
@@ -1167,13 +1110,11 @@ footer strong {color:var(--gold)}
   <div class="projects-grid">
 
     <article class="project-card reveal">
-
       <div class="project-art art-one">
         <span class="project-number">01</span>
         <div class="project-art-mark">WEB</div>
         <span class="art-caption">DIGITAL EXPERIENCES</span>
       </div>
-
       <div class="project-info">
         <small>WEB DEVELOPMENT</small>
         <h3>Websites</h3>
@@ -1183,17 +1124,14 @@ footer strong {color:var(--gold)}
         </p>
         <span class="project-status"><i></i> PORTFOLIO IN PROGRESS</span>
       </div>
-
     </article>
 
     <article class="project-card reveal">
-
       <div class="project-art art-two">
         <span class="project-number">02</span>
         <div class="project-art-mark">APP</div>
         <span class="art-caption">TOOLS & APPLICATIONS</span>
       </div>
-
       <div class="project-info">
         <small>SOFTWARE & DIGITAL TOOLS</small>
         <h3>Applications</h3>
@@ -1203,17 +1141,14 @@ footer strong {color:var(--gold)}
         </p>
         <span class="project-status"><i></i> IN DEVELOPMENT</span>
       </div>
-
     </article>
 
     <article class="project-card reveal">
-
       <div class="project-art art-three">
         <span class="project-number">03</span>
         <div class="project-art-mark">IDEA</div>
         <span class="art-caption">THE NEXT CHAPTER</span>
       </div>
-
       <div class="project-info">
         <small>EXPERIMENTS & INNOVATION</small>
         <h3>Future Concepts</h3>
@@ -1223,7 +1158,6 @@ footer strong {color:var(--gold)}
         </p>
         <span class="project-status"><i></i> COMING SOON</span>
       </div>
-
     </article>
 
   </div>
@@ -1234,7 +1168,7 @@ footer strong {color:var(--gold)}
 
 </section>
 
-<!-- ACHIEVEMENTS -->
+<!-- MILESTONES -->
 
 <section class="section" id="achievements">
 
@@ -1287,7 +1221,6 @@ footer strong {color:var(--gold)}
 <section class="future" id="future">
 
   <div class="reveal">
-
     <div class="eyebrow">BEYOND TODAY</div>
 
     <h2>The Future Vision</h2>
@@ -1299,7 +1232,6 @@ footer strong {color:var(--gold)}
     </p>
 
     <a href="#contact" class="gold-button">DISCOVER THE JOURNEY</a>
-
   </div>
 
 </section>
@@ -1352,7 +1284,7 @@ footer strong {color:var(--gold)}
 
 <script>
 
-/* PAGE INITIALISATION */
+/* LOADER */
 
 const loader = document.getElementById("loader");
 
@@ -1368,7 +1300,6 @@ const menuButton = document.getElementById("menuButton");
 const navLinks = document.getElementById("navLinks");
 
 menuButton.addEventListener("click", () => {
-
   const opened = navLinks.classList.toggle("open");
 
   menuButton.setAttribute("aria-expanded", String(opened));
@@ -1376,23 +1307,16 @@ menuButton.addEventListener("click", () => {
     "aria-label",
     opened ? "Close navigation" : "Open navigation"
   );
-
   menuButton.textContent = opened ? "×" : "☰";
-
 });
 
 navLinks.querySelectorAll("a").forEach(link => {
-
   link.addEventListener("click", () => {
-
     navLinks.classList.remove("open");
-
     menuButton.setAttribute("aria-expanded", "false");
     menuButton.setAttribute("aria-label", "Open navigation");
     menuButton.textContent = "☰";
-
   });
-
 });
 
 /* CURRENT YEAR */
@@ -1405,31 +1329,21 @@ document.getElementById("year").textContent =
 const revealItems = document.querySelectorAll(".reveal");
 
 if ("IntersectionObserver" in window) {
-
   const revealObserver = new IntersectionObserver(entries => {
-
     entries.forEach(entry => {
-
       if (entry.isIntersecting) {
-
         entry.target.classList.add("visible");
         revealObserver.unobserve(entry.target);
-
       }
-
     });
-
   }, {threshold:0.12});
 
   revealItems.forEach(item => revealObserver.observe(item));
-
 } else {
-
   revealItems.forEach(item => item.classList.add("visible"));
-
 }
 
-/* SCROLL PROGRESS AND NAVIGATION */
+/* SCROLL PROGRESS AND ACTIVE NAVIGATION */
 
 const scrollProgress = document.getElementById("scrollProgress");
 const backToTop = document.getElementById("backToTop");
@@ -1437,7 +1351,6 @@ const sections = document.querySelectorAll("main section[id]");
 const navItems = document.querySelectorAll(".nav-links a");
 
 function updateScrollUI() {
-
   const scrollable =
     document.documentElement.scrollHeight - window.innerHeight;
 
@@ -1446,24 +1359,18 @@ function updateScrollUI() {
     : 0;
 
   scrollProgress.style.width = progress + "%";
-
   backToTop.classList.toggle("show", window.scrollY > 550);
 
   let current = "home";
 
   sections.forEach(section => {
-
     if (window.scrollY >= section.offsetTop - 160) {
       current = section.id;
     }
-
   });
 
   navItems.forEach(item => {
-
-    const active =
-      item.getAttribute("href") === "#" + current;
-
+    const active = item.getAttribute("href") === "#" + current;
     item.classList.toggle("active", active);
 
     if (active) {
@@ -1471,14 +1378,11 @@ function updateScrollUI() {
     } else {
       item.removeAttribute("aria-current");
     }
-
   });
-
 }
 
 window.addEventListener("scroll", updateScrollUI, {passive:true});
 window.addEventListener("resize", updateScrollUI);
-
 updateScrollUI();
 
 /* INTERACTIVE 3D WORKSTATION */
@@ -1495,9 +1399,7 @@ const reduceMotion = window.matchMedia(
 ).matches;
 
 if (finePointer && !reduceMotion) {
-
   workstationArea.addEventListener("pointermove", event => {
-
     const rect = workstationArea.getBoundingClientRect();
 
     const x = (event.clientX - rect.left) / rect.width - .5;
@@ -1505,26 +1407,18 @@ if (finePointer && !reduceMotion) {
 
     workstation.style.transform =
       `rotateX(${-y * 6 + 2}deg) rotateY(${x * 9}deg)`;
-
   });
 
   workstationArea.addEventListener("pointerleave", () => {
-
-    workstation.style.transform =
-      "rotateX(2deg) rotateY(0deg)";
-
+    workstation.style.transform = "rotateX(2deg) rotateY(0deg)";
   });
-
 }
 
 /* PROJECT CARD INTERACTION */
 
 if (finePointer && !reduceMotion) {
-
   document.querySelectorAll(".project-card").forEach(card => {
-
     card.addEventListener("pointermove", event => {
-
       const rect = card.getBoundingClientRect();
 
       const x = (event.clientX - rect.left) / rect.width - .5;
@@ -1532,15 +1426,12 @@ if (finePointer && !reduceMotion) {
 
       card.style.transform =
         `translateY(-8px) rotateX(${-y * 3}deg) rotateY(${x * 3}deg)`;
-
     });
 
     card.addEventListener("pointerleave", () => {
       card.style.transform = "";
     });
-
   });
-
 }
 
 </script>
