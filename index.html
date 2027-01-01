@@ -4,412 +4,745 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#061a13">
+<meta name="theme-color" content="#eee9dd">
 
-<title>VGOAT | Vivek Poonia</title>
-<meta name="description" content="VGOAT — Vivek Poonia's personal digital portfolio. Think Beyond the Limits.">
+<title>VGOAT — Vivek Poonia</title>
+
+<meta name="description" content="VGOAT — The creative digital world of Vivek Poonia. Think Beyond the Limits.">
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
 :root {
-    --bg:#061a13;
-    --green:#123d2b;
-    --gold:#d8bd83;
-    --gold2:#f2dfb0;
-    --white:#f5f2e9;
-    --muted:#b5c2b8;
-    --border:rgba(216,189,131,.25);
+ --ivory:#eee9dd;
+ --cream:#f8f5ed;
+ --sand:#d9cfbc;
+ --gold:#a98242;
+ --gold-light:#d6bb83;
+ --dark:#27251f;
+ --muted:#777367;
+ --line:rgba(133,105,58,.25);
 }
 
 * {
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth;
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html {
+ scroll-behavior:smooth;
 }
 
 body {
-    font-family:Arial, sans-serif;
-    background:var(--bg);
-    color:var(--white);
-    overflow-x:hidden;
-    line-height:1.6;
+ background:var(--ivory);
+ color:var(--dark);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
 }
 
 a {
-    text-decoration:none;
-    color:inherit;
+ color:inherit;
+ text-decoration:none;
+}
+
+button {
+ font:inherit;
 }
 
 header {
-    position:fixed;
-    top:0;
-    width:100%;
-    z-index:100;
-    background:rgba(6,26,19,.8);
-    backdrop-filter:blur(18px);
-    border-bottom:1px solid var(--border);
+ position:fixed;
+ top:0;
+ width:100%;
+ z-index:100;
+ background:rgba(238,233,221,.87);
+ backdrop-filter:blur(18px);
+ border-bottom:1px solid var(--line);
 }
 
 .navbar {
-    max-width:1250px;
-    margin:auto;
-    padding:17px 6%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+ max-width:1450px;
+ margin:auto;
+ padding:20px 6%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
 }
 
 .logo {
-    color:var(--gold);
-    font-family:Georgia,serif;
-    font-size:27px;
-    font-weight:bold;
-    letter-spacing:3px;
+ font-family:'Cormorant Garamond',serif;
+ font-size:29px;
+ font-weight:700;
+ letter-spacing:4px;
+ color:var(--gold);
 }
 
 .logo span {
-    color:var(--white);
+ color:var(--dark);
 }
 
-nav {
-    display:flex;
-    align-items:center;
-    gap:25px;
+.nav-links {
+ display:flex;
+ align-items:center;
+ gap:32px;
 }
 
-nav a {
-    color:var(--muted);
-    font-size:13px;
-    transition:.3s;
+.nav-links a {
+ font-size:11px;
+ letter-spacing:1.5px;
+ text-transform:uppercase;
+ color:#625d52;
+ transition:.3s;
 }
 
-nav a:hover {
-    color:var(--gold);
+.nav-links a:hover {
+ color:var(--gold);
 }
 
-.menu-btn {
-    display:none;
-    background:transparent;
-    color:var(--gold);
-    border:1px solid var(--border);
-    padding:8px 12px;
-    font-size:20px;
+.menu {
+ display:none;
+ background:none;
+ border:1px solid var(--line);
+ padding:8px 12px;
+ color:var(--gold);
+ font-size:20px;
+ cursor:pointer;
 }
+
+/* HERO */
 
 .hero {
-    min-height:100vh;
-    position:relative;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:130px 7% 80px;
-    overflow:hidden;
-    background:
-      radial-gradient(ellipse at 50% 45%,#123c2a 0%,#091e15 48%,#061a13 80%);
+ min-height:100vh;
+ position:relative;
+ overflow:hidden;
+ padding:135px 5% 65px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ text-align:center;
+ background:
+ radial-gradient(ellipse at 50% 25%,#fffdf7 0%,transparent 65%),
+ linear-gradient(180deg,#f4f0e7,#e5dece);
 }
 
-#three-scene {
-    position:absolute;
-    inset:0;
-    z-index:1;
+.hero:before {
+ content:"";
+ position:absolute;
+ inset:0;
+ pointer-events:none;
+ opacity:.35;
+ background:
+ radial-gradient(ellipse at 5% 65%,#a99d80 0%,transparent 32%),
+ radial-gradient(ellipse at 95% 65%,#b5a98c 0%,transparent 32%);
 }
 
-#three-scene canvas {
-    width:100%;
-    height:100%;
-    display:block;
+.hero-heading {
+ position:relative;
+ z-index:5;
 }
 
-.hero-content {
-    position:relative;
-    z-index:3;
-    pointer-events:none;
-    max-width:850px;
-}
-
-.hero-content a {
-    pointer-events:auto;
-}
-
-.hero-label {
-    color:var(--gold);
-    letter-spacing:5px;
-    text-transform:uppercase;
-    font-size:11px;
-    margin-bottom:20px;
+.eyebrow {
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:5px;
+ text-transform:uppercase;
 }
 
 .hero h1 {
-    font-family:Georgia,serif;
-    font-size:clamp(65px,12vw,135px);
-    line-height:1;
-    letter-spacing:7px;
-    color:var(--gold);
-    text-shadow:0 5px 35px rgba(216,189,131,.25);
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(65px,11vw,145px);
+ font-weight:500;
+ letter-spacing:5px;
+ line-height:1;
+ margin:13px 0;
+ color:#8e6b35;
+ background:linear-gradient(110deg,#745020,#d7b66d,#805d2b);
+ background-clip:text;
+ -webkit-background-clip:text;
+ -webkit-text-fill-color:transparent;
 }
 
 .hero h2 {
-    font-family:Georgia,serif;
-    font-size:clamp(22px,4vw,38px);
-    font-weight:normal;
-    margin-top:22px;
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(19px,3vw,29px);
+ font-weight:500;
+ letter-spacing:4px;
+ text-transform:uppercase;
 }
 
-.hero p {
-    color:var(--muted);
-    max-width:600px;
-    margin:18px auto 28px;
+.hero-description {
+ font-size:13px;
+ color:var(--muted);
+ margin-top:12px;
 }
 
-.btn {
-    display:inline-block;
-    padding:13px 26px;
-    border:1px solid var(--gold);
-    color:var(--gold);
-    margin:6px;
-    font-size:12px;
-    letter-spacing:1px;
-    transition:.3s;
+/* SHOWCASE */
+
+.showcase {
+ position:relative;
+ width:100%;
+ max-width:1190px;
+ min-height:475px;
+ margin:30px auto 0;
+ display:flex;
+ justify-content:center;
+ align-items:flex-end;
+ gap:22px;
+ perspective:1400px;
+ z-index:3;
 }
 
-.btn.primary {
-    background:var(--gold);
-    color:var(--bg);
+.project {
+ width:31%;
+ position:relative;
+ transform-style:preserve-3d;
+ transition:transform .45s ease;
 }
 
-.btn:hover {
-    background:var(--gold2);
-    color:var(--bg);
-    transform:translateY(-3px);
+.project:hover {
+ transform:translateY(-13px) rotateY(0deg) scale(1.025);
 }
 
-.scroll-hint {
-    position:absolute;
-    z-index:4;
-    bottom:24px;
-    color:var(--gold);
-    font-size:10px;
-    letter-spacing:3px;
+.project.left {
+ transform:rotateY(8deg) translateY(24px);
 }
+
+.project.right {
+ transform:rotateY(-8deg) translateY(24px);
+}
+
+.project.left:hover,
+.project.right:hover {
+ transform:translateY(-5px) rotateY(0deg) scale(1.025);
+}
+
+.screen {
+ height:245px;
+ border:6px solid #383a35;
+ border-bottom:12px solid #383a35;
+ border-radius:10px;
+ overflow:hidden;
+ position:relative;
+ background:#fff;
+ box-shadow:0 15px 35px rgba(42,34,19,.2);
+}
+
+.screen-top {
+ height:18px;
+ background:#363933;
+ display:flex;
+ align-items:center;
+ padding:0 8px;
+ gap:4px;
+}
+
+.screen-top i {
+ width:4px;
+ height:4px;
+ border-radius:50%;
+ background:#d2b77d;
+}
+
+.preview {
+ height:100%;
+ padding:15px;
+ position:relative;
+ overflow:hidden;
+}
+
+.preview h3 {
+ font-family:'Cormorant Garamond',serif;
+ font-size:29px;
+ line-height:1.05;
+ font-weight:600;
+}
+
+.preview p {
+ font-size:8px;
+ margin-top:8px;
+}
+
+.preview button {
+ border:0;
+ background:var(--gold);
+ color:white;
+ font-size:7px;
+ padding:7px 12px;
+ margin-top:12px;
+}
+
+.preview-moss {
+ background:linear-gradient(135deg,#f2f1df,#dfe3cd);
+ color:#263b24;
+}
+
+.preview-moss:after {
+ content:"";
+ position:absolute;
+ width:95px;
+ height:95px;
+ border-radius:50%;
+ background:radial-gradient(circle at 35% 30%,#a6bd76,#254b22 65%,#122815);
+ right:10px;
+ bottom:20px;
+ box-shadow:0 15px 25px #53644555;
+}
+
+.preview-water {
+ background:linear-gradient(160deg,#9dd3e0,#2d8b9d 60%,#104f66);
+ color:white;
+}
+
+.preview-water:after {
+ content:"";
+ position:absolute;
+ right:-20px;
+ bottom:-45px;
+ width:190px;
+ height:120px;
+ border-radius:50%;
+ background:linear-gradient(130deg,#b9f0eb,#1687a1);
+ transform:rotate(-15deg);
+ opacity:.8;
+}
+
+.preview-water h3,
+.preview-water p,
+.preview-water button {
+ position:relative;
+ z-index:2;
+}
+
+.preview-black {
+ background:radial-gradient(circle at 70% 40%,#3d315a,#090b16 70%);
+ color:#fff;
+}
+
+.preview-black:after {
+ content:"✧";
+ position:absolute;
+ right:18px;
+ bottom:5px;
+ font-size:100px;
+ color:#b8a5e9;
+ text-shadow:0 0 25px #a48ce8;
+}
+
+.screen-stand {
+ width:32%;
+ height:22px;
+ background:linear-gradient(90deg,#9c927f,#eee5d3,#a79b85);
+ margin:auto;
+}
+
+.podium {
+ min-height:105px;
+ padding:15px 10px;
+ text-align:center;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ background:linear-gradient(115deg,#b6a991,#eee5d4 30%,#c7bba5 75%,#a69a84);
+ border-top:2px solid #f9f2e5;
+ box-shadow:0 18px 30px rgba(45,35,19,.17);
+}
+
+.podium strong {
+ font-family:'Cormorant Garamond',serif;
+ color:#755529;
+ font-size:17px;
+ letter-spacing:2px;
+}
+
+.podium span {
+ font-size:8px;
+ letter-spacing:2px;
+ color:#77664b;
+ margin-top:5px;
+}
+
+.hero-note {
+ position:relative;
+ z-index:5;
+ color:var(--gold);
+ font-size:9px;
+ letter-spacing:3px;
+ margin-top:35px;
+}
+
+/* SECTION COMMON */
 
 .section {
-    max-width:1250px;
-    margin:auto;
-    padding:100px 8%;
+ max-width:1250px;
+ margin:auto;
+ padding:110px 7%;
 }
 
-.section-heading {
-    text-align:center;
-    margin-bottom:50px;
+.section-header {
+ text-align:center;
+ margin-bottom:55px;
 }
 
-.section-heading span {
-    color:var(--gold);
-    letter-spacing:4px;
-    font-size:11px;
-    text-transform:uppercase;
+.section-header span {
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:4px;
+ text-transform:uppercase;
 }
 
-.section-heading h2 {
-    font-family:Georgia,serif;
-    font-weight:normal;
-    font-size:clamp(32px,5vw,48px);
-    margin-top:10px;
+.section-header h2 {
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(38px,6vw,65px);
+ font-weight:500;
+ margin-top:10px;
 }
 
-.section-heading p {
-    color:var(--muted);
-    margin-top:10px;
+.section-header p {
+ color:var(--muted);
+ font-size:13px;
+ margin-top:10px;
 }
+
+/* ABOUT */
 
 .about-grid {
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    align-items:center;
-    gap:50px;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ align-items:center;
+ gap:65px;
 }
 
-.about-mark {
-    min-height:330px;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    position:relative;
-    border:1px solid var(--border);
-    background:radial-gradient(circle,rgba(216,189,131,.12),transparent 65%);
+.about-art {
+ min-height:390px;
+ background:linear-gradient(145deg,#e0d7c5,#f8f3e8);
+ border:1px solid var(--line);
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ position:relative;
+ overflow:hidden;
 }
 
-.about-mark strong {
-    font-family:Georgia,serif;
-    font-size:clamp(55px,9vw,100px);
-    color:var(--gold);
-    letter-spacing:5px;
+.about-art:before,
+.about-art:after {
+ content:"";
+ position:absolute;
+ width:260px;
+ height:260px;
+ border:1px solid #aa8956;
+ border-radius:50%;
 }
 
-.about-mark:before {
-    content:"";
-    position:absolute;
-    width:75%;
-    height:75%;
-    border:1px solid rgba(216,189,131,.25);
-    border-radius:50%;
+.about-art:after {
+ width:200px;
+ height:200px;
 }
 
-.about-text h3 {
-    font-family:Georgia,serif;
-    color:var(--gold);
-    font-size:29px;
-    margin-bottom:16px;
+.about-art strong {
+ font:500 85px 'Cormorant Garamond',serif;
+ color:var(--gold);
+ z-index:2;
+ letter-spacing:5px;
 }
 
-.about-text p {
-    color:var(--muted);
-    margin-bottom:14px;
+.about-copy h3 {
+ font:500 38px 'Cormorant Garamond',serif;
+ margin-bottom:20px;
 }
 
-.cards {
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:22px;
+.about-copy p {
+ font-size:14px;
+ color:var(--muted);
+ margin-bottom:16px;
 }
 
-.card {
-    min-height:220px;
-    padding:28px 24px;
-    background:linear-gradient(145deg,rgba(21,60,42,.75),rgba(7,28,20,.8));
-    border:1px solid var(--border);
-    transition:.35s;
+/* PROJECTS */
+
+.projects-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:25px;
 }
 
-.card:hover {
-    transform:translateY(-8px);
-    border-color:var(--gold);
-    box-shadow:0 15px 40px rgba(0,0,0,.25);
+.project-card {
+ background:#f8f5ed;
+ border:1px solid var(--line);
+ box-shadow:0 12px 30px rgba(68,53,28,.06);
+ transition:.35s;
 }
 
-.card .number {
-    color:var(--gold);
-    font-family:Georgia,serif;
-    font-size:30px;
+.project-card:hover {
+ transform:translateY(-10px);
+ box-shadow:0 22px 45px rgba(68,53,28,.13);
 }
 
-.card h3 {
-    font-family:Georgia,serif;
-    font-size:22px;
-    margin:14px 0 10px;
+.project-image {
+ height:190px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-family:'Cormorant Garamond',serif;
+ font-size:32px;
+ color:white;
+ overflow:hidden;
 }
 
-.card p {
-    color:var(--muted);
-    font-size:14px;
+.project-image.one {
+ background:linear-gradient(135deg,#23452d,#8a9c6b);
 }
+
+.project-image.two {
+ background:linear-gradient(135deg,#0f586b,#8bc8ca);
+}
+
+.project-image.three {
+ background:linear-gradient(135deg,#171727,#655482);
+}
+
+.project-info {
+ padding:24px;
+}
+
+.project-info small {
+ color:var(--gold);
+ font-size:9px;
+ letter-spacing:2px;
+}
+
+.project-info h3 {
+ font:500 25px 'Cormorant Garamond',serif;
+ margin:8px 0;
+}
+
+.project-info p {
+ font-size:12px;
+ color:var(--muted);
+}
+
+/* ACHIEVEMENTS */
+
+.achievement-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+}
+
+.achievement {
+ padding:35px 25px;
+ background:#f8f5ed;
+ border:1px solid var(--line);
+ text-align:center;
+}
+
+.achievement strong {
+ font:500 43px 'Cormorant Garamond',serif;
+ color:var(--gold);
+}
+
+.achievement h3 {
+ font:500 22px 'Cormorant Garamond',serif;
+ margin:10px 0;
+}
+
+.achievement p {
+ color:var(--muted);
+ font-size:12px;
+}
+
+/* FUTURE */
 
 .future {
-    background:linear-gradient(135deg,#0b241a,#123d2b,#0b241a);
-    border-top:1px solid var(--border);
-    border-bottom:1px solid var(--border);
-    text-align:center;
-}
-
-.future-inner {
-    max-width:750px;
-    margin:auto;
+ text-align:center;
+ background:linear-gradient(120deg,#ded3be,#f5f0e5,#d8cbb5);
+ padding:110px 8%;
 }
 
 .future h2 {
-    font-family:Georgia,serif;
-    color:var(--gold);
-    font-size:clamp(35px,6vw,55px);
-    margin:15px 0;
+ font:500 clamp(40px,6vw,70px) 'Cormorant Garamond',serif;
+ color:#806235;
+ margin:15px 0;
 }
 
 .future p {
-    color:var(--muted);
+ color:#6d675c;
+ max-width:650px;
+ margin:auto;
+ font-size:14px;
 }
 
+/* CONTACT */
+
 .contact-box {
-    text-align:center;
-    padding:45px 20px;
-    border:1px solid var(--border);
-    background:rgba(18,61,43,.25);
+ text-align:center;
+ padding:55px 25px;
+ border:1px solid var(--line);
+ background:#f8f5ed;
 }
 
 .contact-box h3 {
-    font-family:Georgia,serif;
-    color:var(--gold);
-    font-size:29px;
-    margin-bottom:12px;
+ font:500 38px 'Cormorant Garamond',serif;
 }
 
 .contact-box p {
-    color:var(--muted);
+ color:var(--muted);
+ font-size:13px;
+ margin-top:12px;
+}
+
+.gold-button {
+ display:inline-block;
+ margin-top:22px;
+ background:#98733e;
+ color:white;
+ padding:13px 26px;
+ font-size:10px;
+ letter-spacing:2px;
+ transition:.3s;
+}
+
+.gold-button:hover {
+ background:#73532b;
+ transform:translateY(-3px);
 }
 
 footer {
-    text-align:center;
-    padding:28px 15px;
-    border-top:1px solid var(--border);
-    color:var(--muted);
-    font-size:12px;
+ border-top:1px solid var(--line);
+ padding:30px;
+ text-align:center;
+ color:var(--muted);
+ font-size:11px;
 }
 
 footer strong {
-    color:var(--gold);
+ color:var(--gold);
 }
 
+/* REVEAL */
+
 .reveal {
-    opacity:0;
-    transform:translateY(25px);
-    transition:.8s ease;
+ opacity:0;
+ transform:translateY(25px);
+ transition:opacity .8s ease,transform .8s ease;
 }
 
 .reveal.visible {
-    opacity:1;
-    transform:translateY(0);
+ opacity:1;
+ transform:translateY(0);
 }
 
-@media(max-width:800px) {
-    nav {
-        display:none;
-        position:absolute;
-        top:65px;
-        left:0;
-        right:0;
-        background:#071c14;
-        padding:22px;
-        flex-direction:column;
-        border-bottom:1px solid var(--border);
-    }
+@media(max-width:850px) {
+ .nav-links {
+  display:none;
+  position:absolute;
+  top:70px;
+  left:0;
+  right:0;
+  padding:25px;
+  background:var(--cream);
+  flex-direction:column;
+  border-bottom:1px solid var(--line);
+ }
 
-    nav.open {
-        display:flex;
-    }
+ .nav-links.open {
+  display:flex;
+ }
 
-    .menu-btn {
-        display:block;
-        cursor:pointer;
-    }
+ .menu {
+  display:block;
+ }
 
-    .about-grid {
-        grid-template-columns:1fr;
-    }
+ .showcase {
+  gap:10px;
+  min-height:370px;
+ }
 
-    .cards {
-        grid-template-columns:1fr;
-    }
+ .screen {
+  height:175px;
+ }
 
-    .section {
-        padding:75px 7%;
-    }
+ .preview {
+  padding:8px;
+ }
+
+ .preview h3 {
+  font-size:20px;
+ }
+
+ .podium {
+  min-height:85px;
+ }
+
+ .podium strong {
+  font-size:12px;
+ }
+
+ .about-grid {
+  grid-template-columns:1fr;
+ }
+
+ .projects-grid,
+ .achievement-grid {
+  grid-template-columns:1fr;
+ }
+
+ .section {
+  padding:80px 7%;
+ }
+}
+
+@media(max-width:520px) {
+ .hero {
+  padding-top:130px;
+ }
+
+ .showcase {
+  flex-direction:column;
+  align-items:center;
+  gap:30px;
+  margin-top:40px;
+ }
+
+ .project {
+  width:88%;
+  max-width:340px;
+ }
+
+ .project.left,
+ .project.right {
+  transform:none;
+ }
+
+ .project:hover {
+  transform:translateY(-5px);
+ }
+
+ .screen {
+  height:210px;
+ }
+
+ .preview {
+  padding:15px;
+ }
+
+ .preview h3 {
+  font-size:29px;
+ }
+
+ .podium {
+  min-height:85px;
+ }
+
+ .hero-note {
+  margin-top:30px;
+ }
 }
 
 @media(prefers-reduced-motion:reduce) {
-    *,*::before,*::after {
-        scroll-behavior:auto!important;
-        animation:none!important;
-        transition:none!important;
-    }
+ *,*::before,*::after {
+  scroll-behavior:auto!important;
+  transition:none!important;
+ }
 }
 </style>
 </head>
@@ -417,424 +750,288 @@ footer strong {
 <body>
 
 <header>
-    <div class="navbar">
-        <a href="#home" class="logo">V<span>GOAT</span></a>
+ <div class="navbar">
+  <a class="logo" href="#home">VGOAT</a>
 
-        <button class="menu-btn" id="menuBtn"
-        aria-label="Open navigation" aria-expanded="false">☰</button>
+  <button class="menu" id="menuButton"
+  aria-label="Open navigation" aria-expanded="false">☰</button>
 
-        <nav id="navMenu">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#achievements">Achievements</a>
-            <a href="#future">Future Vision</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </div>
+  <nav class="nav-links" id="navigation">
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#projects">Creations</a>
+   <a href="#achievements">Achievements</a>
+   <a href="#future">Vision</a>
+   <a href="#contact">Contact</a>
+  </nav>
+ </div>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
 
-    <div id="three-scene" aria-hidden="true"></div>
+ <div class="hero-heading reveal">
+  <div class="eyebrow">THE DIGITAL WORLD OF VIVEK POONIA</div>
 
-    <div class="hero-content reveal">
-        <div class="hero-label">
-            THE DIGITAL WORLD OF VIVEK POONIA
-        </div>
+  <h1>VGOAT</h1>
 
-        <h1>VGOAT</h1>
+  <h2>THINK BEYOND THE LIMITS</h2>
 
-        <h2>Think Beyond the Limits</h2>
+  <p class="hero-description">
+   Creativity. Technology. Ideas. Innovation.
+  </p>
+ </div>
 
-        <p>
-            Welcome to my digital world — where creativity,
-            technology, ideas and ambition come together.
-        </p>
+ <!-- THREE WEBSITE SHOWCASE SCREENS -->
 
-        <a href="#projects" class="btn primary">EXPLORE MY WORK</a>
-        <a href="#about" class="btn">DISCOVER MY STORY</a>
+ <div class="showcase">
+
+  <article class="project left">
+   <div class="screen">
+    <div class="screen-top"><i></i><i></i><i></i></div>
+    <div class="preview preview-moss">
+     <h3>Creative<br>Ideas</h3>
+     <p>DESIGN BEYOND ORDINARY</p>
+     <button>EXPLORE</button>
     </div>
+   </div>
+   <div class="screen-stand"></div>
+   <div class="podium">
+    <strong>MY CREATIONS</strong>
+    <span>WEB DEVELOPMENT</span>
+   </div>
+  </article>
 
-    <div class="scroll-hint">SCROLL TO EXPLORE ↓</div>
+  <article class="project">
+   <div class="screen">
+    <div class="screen-top"><i></i><i></i><i></i></div>
+    <div class="preview preview-water">
+     <h3>Digital<br>Experiences</h3>
+     <p>BUILDING THE FUTURE</p>
+     <button>DISCOVER</button>
+    </div>
+   </div>
+   <div class="screen-stand"></div>
+   <div class="podium">
+    <strong>VGOAT STUDIO</strong>
+    <span>IDEAS INTO REALITY</span>
+   </div>
+  </article>
+
+  <article class="project right">
+   <div class="screen">
+    <div class="screen-top"><i></i><i></i><i></i></div>
+    <div class="preview preview-black">
+     <h3>Future<br>Vision</h3>
+     <p>IMAGINE. CREATE. INNOVATE.</p>
+     <button>EXPLORE</button>
+    </div>
+   </div>
+   <div class="screen-stand"></div>
+   <div class="podium">
+    <strong>FUTURE PROJECTS</strong>
+    <span>BEYOND LIMITS</span>
+   </div>
+  </article>
+
+ </div>
+
+ <div class="hero-note">
+  AN INDEPENDENT DIGITAL JOURNEY · BY VIVEK POONIA
+ </div>
+
 </section>
+
+<!-- ABOUT -->
 
 <section class="section" id="about">
 
-    <div class="section-heading reveal">
-        <span>GET TO KNOW ME</span>
-        <h2>About Me</h2>
-        <p>The person behind the VGOAT vision.</p>
-    </div>
+ <div class="section-header reveal">
+  <span>THE PERSON BEHIND THE BRAND</span>
+  <h2>About Me</h2>
+  <p>Discover the story behind VGOAT.</p>
+ </div>
 
-    <div class="about-grid reveal">
-        <div class="about-mark">
-            <strong>VGOAT</strong>
-        </div>
+ <div class="about-grid reveal">
 
-        <div class="about-text">
-            <h3>Hello, I'm Vivek Poonia.</h3>
+  <div class="about-art">
+   <strong>VGOAT</strong>
+  </div>
 
-            <p>
-                Welcome to my personal portfolio. I am building
-                my digital identity through creativity, learning,
-                technology and new ideas.
-            </p>
+  <div class="about-copy">
+   <h3>Hello, I'm Vivek Poonia.</h3>
 
-            <p>
-                This website is where I will showcase my journey,
-                the websites I create, the projects I develop and
-                the goals I want to achieve.
-            </p>
+   <p>
+    Welcome to my personal digital world. VGOAT represents
+    my journey through technology, creativity and innovation.
+   </p>
 
-            <p>
-                My philosophy is simple: Think Beyond the Limits.
-            </p>
-        </div>
-    </div>
+   <p>
+    Here I showcase my websites, digital projects, achievements
+    and ideas that I want to bring to life.
+   </p>
+
+   <p>
+    My philosophy is simple: Think Beyond the Limits.
+   </p>
+  </div>
+
+ </div>
 </section>
+
+<!-- CREATIONS -->
 
 <section class="section" id="projects">
 
-    <div class="section-heading reveal">
-        <span>MY DIGITAL CREATIONS</span>
-        <h2>My Projects & Websites</h2>
-        <p>A growing collection of my digital work.</p>
-    </div>
+ <div class="section-header reveal">
+  <span>SELECTED DIGITAL WORK</span>
+  <h2>My Creations</h2>
+  <p>A growing collection of websites and digital projects.</p>
+ </div>
 
-    <div class="cards reveal">
-        <article class="card">
-            <div class="number">01</div>
-            <h3>My Websites</h3>
-            <p>Websites designed and developed by Vivek Poonia.</p>
-        </article>
+ <div class="projects-grid reveal">
 
-        <article class="card">
-            <div class="number">02</div>
-            <h3>My Applications</h3>
-            <p>Digital tools and application ideas that I develop and explore.</p>
-        </article>
+  <article class="project-card">
+   <div class="project-image one">Websites</div>
+   <div class="project-info">
+    <small>01 / WEB DEVELOPMENT</small>
+    <h3>My Websites</h3>
+    <p>Websites created and developed by Vivek Poonia.</p>
+   </div>
+  </article>
 
-        <article class="card">
-            <div class="number">03</div>
-            <h3>Upcoming Projects</h3>
-            <p>New ideas and future projects in the VGOAT journey.</p>
-        </article>
-    </div>
+  <article class="project-card">
+   <div class="project-image two">Applications</div>
+   <div class="project-info">
+    <small>02 / DIGITAL TOOLS</small>
+    <h3>My Applications</h3>
+    <p>Applications and digital tools developed through ideas and learning.</p>
+   </div>
+  </article>
+
+  <article class="project-card">
+   <div class="project-image three">Innovation</div>
+   <div class="project-info">
+    <small>03 / UPCOMING WORK</small>
+    <h3>Future Projects</h3>
+    <p>A space for upcoming projects and future creations.</p>
+   </div>
+  </article>
+
+ </div>
 </section>
+
+<!-- ACHIEVEMENTS -->
 
 <section class="section" id="achievements">
 
-    <div class="section-heading reveal">
-        <span>MY PROGRESS</span>
-        <h2>Achievements</h2>
-        <p>A space to showcase real milestones and accomplishments.</p>
-    </div>
+ <div class="section-header reveal">
+  <span>THE JOURNEY SO FAR</span>
+  <h2>Achievements</h2>
+  <p>Every milestone is a part of the journey.</p>
+ </div>
 
-    <div class="cards reveal">
-        <article class="card">
-            <div class="number">01</div>
-            <h3>Learning</h3>
-            <p>Skills and knowledge I have learned. Details coming soon.</p>
-        </article>
+ <div class="achievement-grid reveal">
 
-        <article class="card">
-            <div class="number">02</div>
-            <h3>Milestones</h3>
-            <p>Important milestones from my personal journey.</p>
-        </article>
+  <article class="achievement">
+   <strong>01</strong>
+   <h3>Learning</h3>
+   <p>Skills and knowledge acquired along the way.</p>
+  </article>
 
-        <article class="card">
-            <div class="number">03</div>
-            <h3>Recognition</h3>
-            <p>Certificates and awards will be showcased here when added.</p>
-        </article>
-    </div>
+  <article class="achievement">
+   <strong>02</strong>
+   <h3>Milestones</h3>
+   <p>Personal and professional milestones.</p>
+  </article>
+
+  <article class="achievement">
+   <strong>03</strong>
+   <h3>Recognition</h3>
+   <p>Certificates and awards to be added.</p>
+  </article>
+
+ </div>
 </section>
+
+<!-- FUTURE -->
 
 <section class="future" id="future">
-    <div class="section" style="padding-top:90px;padding-bottom:90px">
-        <div class="future-inner reveal">
-            <span class="hero-label">BEYOND TODAY</span>
-            <h2>The Future Vision</h2>
 
-            <p>
-                VGOAT is more than a website. It is a growing
-                digital identity. My vision is to keep learning,
-                building innovative projects and exploring new
-                possibilities in technology.
-            </p>
+ <div class="reveal">
+  <div class="eyebrow">BEYOND TODAY</div>
 
-            <a href="#contact" class="btn">BE PART OF THE JOURNEY</a>
-        </div>
-    </div>
+  <h2>The Future Vision</h2>
+
+  <p>
+   VGOAT is a growing digital identity. My ambition is to
+   explore new technologies, create innovative experiences
+   and transform ideas into meaningful digital projects.
+  </p>
+
+  <a href="#contact" class="gold-button">DISCOVER THE JOURNEY</a>
+ </div>
+
 </section>
+
+<!-- CONTACT -->
 
 <section class="section" id="contact">
 
-    <div class="section-heading reveal">
-        <span>LET'S CONNECT</span>
-        <h2>Contact Me</h2>
-        <p>Have an idea, question or opportunity?</p>
-    </div>
+ <div class="section-header reveal">
+  <span>LET'S CONNECT</span>
+  <h2>Contact</h2>
+  <p>Ideas begin with a conversation.</p>
+ </div>
 
-    <div class="contact-box reveal">
-        <h3>Let's Create Something Great.</h3>
-        <p>Contact information will be added here.</p>
-    </div>
+ <div class="contact-box reveal">
+  <h3>Let's Create Something Great.</h3>
+  <p>Contact information will be added here.</p>
+ </div>
+
 </section>
 
 </main>
 
 <footer>
-    <p>© <span id="year"></span> <strong>VGOAT</strong> | By Vivek Poonia</p>
-    <p>Think Beyond the Limits.</p>
+ <p>© <span id="year"></span> <strong>VGOAT</strong> — By Vivek Poonia</p>
+ <p>Think Beyond the Limits.</p>
 </footer>
 
 <script>
-const menuBtn = document.getElementById("menuBtn");
-const navMenu = document.getElementById("navMenu");
+const menuButton=document.getElementById("menuButton");
+const navigation=document.getElementById("navigation");
 
-menuBtn.addEventListener("click", () => {
-    const open = navMenu.classList.toggle("open");
-    menuBtn.setAttribute("aria-expanded", String(open));
+menuButton.addEventListener("click",()=>{
+ const opened=navigation.classList.toggle("open");
+ menuButton.setAttribute("aria-expanded",String(opened));
 });
 
-navMenu.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-        navMenu.classList.remove("open");
-        menuBtn.setAttribute("aria-expanded", "false");
-    });
+navigation.querySelectorAll("a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  navigation.classList.remove("open");
+  menuButton.setAttribute("aria-expanded","false");
+ });
 });
 
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+document.getElementById("year").textContent=
+ new Date().getFullYear();
 
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-        }
-    });
-}, {threshold:0.12});
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
 
-document.querySelectorAll(".reveal").forEach(el => {
-    observer.observe(el);
+document.querySelectorAll(".reveal").forEach(element=>{
+ observer.observe(element);
 });
-</script>
-
-<!-- REAL 3D ENVIRONMENT -->
-<script type="module">
-import * as THREE from
-"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
-
-const container = document.getElementById("three-scene");
-
-if (container) {
-
-    const scene = new THREE.Scene();
-
-    const camera = new THREE.PerspectiveCamera(
-        42,
-        container.clientWidth / container.clientHeight,
-        0.1,
-        100
-    );
-
-    camera.position.set(0, 0, 10);
-
-    const renderer = new THREE.WebGLRenderer({
-        alpha:true,
-        antialias:true
-    });
-
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
-    renderer.setSize(container.clientWidth,container.clientHeight);
-    renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.3;
-
-    container.appendChild(renderer.domElement);
-
-    // Lighting
-    scene.add(new THREE.AmbientLight(0xffffff,1.1));
-
-    const goldLight = new THREE.PointLight(0xffd78a,100,30);
-    goldLight.position.set(3,4,5);
-    scene.add(goldLight);
-
-    const greenLight = new THREE.PointLight(0x16865a,90,30);
-    greenLight.position.set(-4,-2,3);
-    scene.add(greenLight);
-
-    const group = new THREE.Group();
-    scene.add(group);
-
-    const goldMaterial = new THREE.MeshStandardMaterial({
-        color:0xd8bd83,
-        metalness:0.85,
-        roughness:0.22
-    });
-
-    // Build a geometric 3D V sculpture
-    function makeTube(points,radius,material) {
-        const curve = new THREE.CatmullRomCurve3(
-            points.map(p => new THREE.Vector3(...p))
-        );
-
-        const geometry = new THREE.TubeGeometry(
-            curve,80,radius,16,false
-        );
-
-        return new THREE.Mesh(geometry,material);
-    }
-
-    const leftArm = makeTube([
-        [-1.25,1.35,0],
-        [-1.05,0.7,0],
-        [-0.55,-0.45,0],
-        [0,-1.25,0]
-    ],0.095,goldMaterial);
-
-    const rightArm = makeTube([
-        [1.25,1.35,0],
-        [1.05,0.7,0],
-        [0.55,-0.45,0],
-        [0,-1.25,0]
-    ],0.095,goldMaterial);
-
-    const crossbar = makeTube([
-        [-0.68,0.05,0.05],
-        [0,0.05,0.05],
-        [0.68,0.05,0.05]
-    ],0.065,goldMaterial);
-
-    group.add(leftArm,rightArm,crossbar);
-
-    // Gold orbital rings
-    const ringMaterial = new THREE.MeshStandardMaterial({
-        color:0xb99a60,
-        metalness:0.9,
-        roughness:0.25
-    });
-
-    const ring1 = new THREE.Mesh(
-        new THREE.TorusGeometry(2.05,0.018,12,160),
-        ringMaterial
-    );
-
-    const ring2 = new THREE.Mesh(
-        new THREE.TorusGeometry(2.35,0.012,12,160),
-        ringMaterial
-    );
-
-    ring1.rotation.x = 1.1;
-    ring1.rotation.y = 0.3;
-
-    ring2.rotation.x = -0.8;
-    ring2.rotation.y = 0.6;
-
-    group.add(ring1,ring2);
-
-    // Floating golden particles
-    const particleCount = 260;
-    const positions = new Float32Array(particleCount*3);
-
-    for(let i=0;i<particleCount;i++) {
-        positions[i*3] = (Math.random()-0.5)*11;
-        positions[i*3+1] = (Math.random()-0.5)*8;
-        positions[i*3+2] = (Math.random()-0.5)*5;
-    }
-
-    const particleGeometry = new THREE.BufferGeometry();
-    particleGeometry.setAttribute(
-        "position",
-        new THREE.BufferAttribute(positions,3)
-    );
-
-    const particleMaterial = new THREE.PointsMaterial({
-        color:0xd8bd83,
-        size:0.025,
-        transparent:true,
-        opacity:0.7
-    });
-
-    const particles = new THREE.Points(
-        particleGeometry,
-        particleMaterial
-    );
-
-    scene.add(particles);
-
-    // Mouse interaction
-    let targetX = 0;
-    let targetY = 0;
-
-    container.addEventListener("pointermove",e => {
-        const rect = container.getBoundingClientRect();
-
-        targetY = ((e.clientX-rect.left)/rect.width-0.5)*0.6;
-        targetX = ((e.clientY-rect.top)/rect.height-0.5)*0.4;
-    });
-
-    container.addEventListener("pointerleave",() => {
-        targetX = 0;
-        targetY = 0;
-    });
-
-    // Animation
-    const reducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    let frameId;
-
-    function animate() {
-        frameId = requestAnimationFrame(animate);
-
-        if(!reducedMotion) {
-            group.rotation.y += 0.0025;
-            group.rotation.x += 0.0007;
-
-            ring1.rotation.z += 0.002;
-            ring2.rotation.z -= 0.0015;
-
-            particles.rotation.y += 0.0005;
-        }
-
-        group.rotation.y += (targetY-group.rotation.y)*0.012;
-        group.rotation.x += (targetX-group.rotation.x)*0.012;
-
-        renderer.render(scene,camera);
-    }
-
-    animate();
-
-    // Responsive resizing
-    const resizeObserver = new ResizeObserver(() => {
-        const width = container.clientWidth;
-        const height = container.clientHeight;
-
-        if(!width || !height) return;
-
-        camera.aspect = width/height;
-        camera.updateProjectionMatrix();
-
-        renderer.setSize(width,height);
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
-    });
-
-    resizeObserver.observe(container);
-
-    window.addEventListener("pagehide",() => {
-        cancelAnimationFrame(frameId);
-        resizeObserver.disconnect();
-        renderer.dispose();
-    },{once:true});
-}
 </script>
 
 </body>
