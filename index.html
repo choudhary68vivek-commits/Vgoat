@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#eee9dd">
-<title>VGOAT | Vivek Poonia</title>
 <meta name="description" content="VGOAT — Think Beyond the Limits. The personal portfolio of Vivek Poonia.">
+<title>VGOAT | Vivek Poonia</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -35,7 +35,6 @@ button {font:inherit}
 ::selection {background:var(--gold);color:white}
 
 /* LOADER */
-
 .loader {
   position:fixed;
   inset:0;
@@ -79,8 +78,7 @@ button {font:inherit}
   to {transform:translateX(300%)}
 }
 
-/* SCROLL BAR */
-
+/* SCROLL PROGRESS */
 .scroll-progress {
   position:fixed;
   top:0;
@@ -92,7 +90,6 @@ button {font:inherit}
 }
 
 /* NAVIGATION */
-
 header {
   position:fixed;
   top:0;
@@ -154,7 +151,6 @@ header {
 }
 
 /* HERO */
-
 .hero {
   min-height:100vh;
   position:relative;
@@ -210,7 +206,6 @@ header {
 }
 
 /* 3D WORKSTATION */
-
 .workstation-area {
   max-width:1100px;
   margin:35px auto 0;
@@ -435,80 +430,36 @@ header {
   transform:translateY(-3px);
 }
 
-/* ABOUT - ATHLETE PHOTOGRAPH */
-
+/* ABOUT ME - TEXT ONLY */
 .about-journey {
-  min-height:760px;
-  padding:110px 7%;
-  display:grid;
-  grid-template-columns:.95fr 1.05fr;
-  align-items:center;
-  gap:65px;
-  position:relative;
-  overflow:hidden;
-  background:
-    radial-gradient(ellipse at 10% 45%,#e9dfcb 0%,transparent 55%),
-    linear-gradient(120deg,#faf8f2,#f0eadf);
-}
-.journey-image {
-  min-height:590px;
-  position:relative;
+  min-height:650px;
+  padding:120px 10%;
   display:flex;
   align-items:center;
   justify-content:center;
-  overflow:hidden;
-  background:radial-gradient(circle,#fffdf8 0%,#e8dfcf 75%);
-  border-radius:48% 48% 8px 8px;
-}
-.journey-image:before {
-  content:"";
-  position:absolute;
-  inset:7%;
-  border:1px solid #b18a4b;
-  border-radius:50%;
-  opacity:.7;
-}
-.journey-circle {
-  position:absolute;
-  width:85%;
-  aspect-ratio:1;
-  border:1px solid #b18a4b;
-  border-radius:50%;
-  opacity:.4;
-}
-.journey-image img {
   position:relative;
-  z-index:2;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 50% 40%,#fffdf8 0%,transparent 65%),
+    linear-gradient(120deg,#faf8f2,#eee7da);
+}
+.journey-content {
   width:100%;
-  height:590px;
-  object-fit:contain;
-  object-position:center bottom;
-  filter:contrast(1.03);
-}
-.journey-image-label {
-  position:absolute;
-  bottom:22px;
-  left:0;
-  right:0;
-  z-index:3;
+  max-width:850px;
+  margin:auto;
   text-align:center;
-  color:#8b6835;
-  font-size:9px;
-  letter-spacing:2px;
-  padding:0 8px;
 }
-.journey-content {max-width:650px}
 .journey-kicker {
   display:inline-block;
   color:#a47a3c;
   font-size:11px;
   letter-spacing:4px;
-  margin-bottom:20px;
+  margin-bottom:25px;
 }
 .journey-content h2 {
   font:500 clamp(42px,5vw,67px)/1.08 'Cormorant Garamond',serif;
   color:#29271f;
-  margin-bottom:22px;
+  margin-bottom:25px;
 }
 .journey-content h2 em {
   display:block;
@@ -517,25 +468,27 @@ header {
 }
 .journey-content h3 {
   font:600 31px 'Cormorant Garamond',serif;
-  margin-bottom:4px;
+  margin-bottom:5px;
 }
 .journey-content h4 {
   font:500 19px 'Cormorant Garamond',serif;
   color:#a77a3c;
-  margin-bottom:24px;
+  margin-bottom:28px;
 }
 .journey-content p {
   color:#625e55;
-  font-size:13px;
-  line-height:1.85;
-  margin-bottom:15px;
+  font-size:14px;
+  line-height:2;
+  margin-bottom:18px;
 }
 .journey-content blockquote {
-  margin-top:25px;
-  padding:12px 20px;
+  margin:30px auto 0;
+  max-width:650px;
+  padding:15px 22px;
   border-left:2px solid #b18a4b;
   color:#98713d;
-  font:italic 500 23px/1.4 'Cormorant Garamond',serif;
+  font:italic 500 23px/1.5 'Cormorant Garamond',serif;
+  text-align:left;
 }
 .journey-signature {
   margin-top:30px;
@@ -546,7 +499,6 @@ header {
 }
 
 /* GENERAL SECTIONS */
-
 .section {
   max-width:1250px;
   margin:auto;
@@ -572,7 +524,6 @@ header {
 }
 
 /* PROJECTS */
-
 .projects-grid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -617,15 +568,15 @@ header {
   right:-18px;
   bottom:-76px;
 }
+.art-one {background:linear-gradient(135deg,#344c3b,#829077 65%,#c0b28e)}
+.art-two {background:linear-gradient(135deg,#315b62,#7c9d98 65%,#c5c1a9)}
+.art-three {background:linear-gradient(135deg,#383443,#776b79 65%,#b4a58e)}
 .project-card:hover .project-art:before {
   transform:scale(1.25) rotate(25deg);
 }
 .project-card:hover .project-art:after {
   transform:scale(1.35) rotate(-20deg);
 }
-.art-one {background:linear-gradient(135deg,#344c3b,#829077 65%,#c0b28e)}
-.art-two {background:linear-gradient(135deg,#315b62,#7c9d98 65%,#c5c1a9)}
-.art-three {background:linear-gradient(135deg,#383443,#776b79 65%,#b4a58e)}
 .project-number {
   position:absolute;
   top:17px;
@@ -693,7 +644,6 @@ header {
 }
 
 /* MILESTONES */
-
 .achievement-grid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -731,7 +681,6 @@ header {
 }
 
 /* FUTURE VISION */
-
 .future {
   padding:100px 7%;
   text-align:center;
@@ -751,7 +700,6 @@ header {
 }
 
 /* CONTACT */
-
 .contact-box {
   text-align:center;
   padding:55px 25px;
@@ -788,7 +736,6 @@ header {
 .contact-detail {font-size:11px!important}
 
 /* FOOTER */
-
 footer {
   text-align:center;
   padding:30px;
@@ -801,7 +748,6 @@ footer {
 footer strong {color:var(--gold)}
 
 /* BACK TO TOP */
-
 .back-to-top {
   position:fixed;
   right:22px;
@@ -829,7 +775,6 @@ footer strong {color:var(--gold)}
 }
 
 /* REVEAL ANIMATION */
-
 .reveal {
   opacity:0;
   transform:translateY(25px);
@@ -841,7 +786,6 @@ footer strong {color:var(--gold)}
 }
 
 /* RESPONSIVE */
-
 @media(max-width:850px) {
   .nav-links {
     display:none;
@@ -861,16 +805,13 @@ footer strong {color:var(--gold)}
   .monitor-screen {height:300px}
 
   .about-journey {
-    grid-template-columns:1fr;
-    padding:75px 6%;
-    gap:40px;
+    min-height:auto;
+    padding:85px 7%;
   }
-  .journey-image {min-height:450px}
-  .journey-image img {height:450px}
-  .journey-content {max-width:100%}
 
   .projects-grid,
   .achievement-grid {grid-template-columns:1fr}
+
   .desk-items {gap:15px}
   .keyboard {width:45%}
   .section {padding:75px 7%}
@@ -893,9 +834,9 @@ footer strong {color:var(--gold)}
   .mouse {width:19px;height:30px}
   .hero-note {font-size:8px;letter-spacing:2px}
 
-  .journey-image {min-height:360px}
-  .journey-image img {height:360px}
   .journey-content h2 {font-size:43px}
+  .journey-content h3 {font-size:28px}
+  .journey-content p {font-size:13px}
   .project-info {padding:22px}
   .project-art {height:175px}
   .back-to-top {right:14px;bottom:14px}
@@ -922,7 +863,6 @@ footer strong {color:var(--gold)}
 <div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- LOADER -->
-
 <div class="loader" id="loader">
   <div class="loader-logo">VGOAT</div>
   <div class="loader-line"></div>
@@ -930,7 +870,6 @@ footer strong {color:var(--gold)}
 </div>
 
 <!-- NAVIGATION -->
-
 <header>
   <div class="navbar">
     <a href="#home" class="logo">VGOAT</a>
@@ -952,7 +891,6 @@ footer strong {color:var(--gold)}
 <main>
 
 <!-- HOME -->
-
 <section class="hero" id="home">
 
   <div class="reveal">
@@ -1024,26 +962,8 @@ footer strong {color:var(--gold)}
 
 </section>
 
-<!-- ABOUT ME: ATHLETE PHOTOGRAPH -->
-
+<!-- ABOUT ME: TEXT ONLY -->
 <section class="about-journey" id="about">
-
-  <div class="journey-image reveal">
-
-    <div class="journey-circle"></div>
-
-    <!-- YOUR WEBP PHOTOGRAPH -->
-    <img
-      src="assets/vivek-athlete.webp"
-      alt="Vivek Poonia during his athletic journey"
-      loading="lazy"
-    >
-
-    <div class="journey-image-label">
-      DISCIPLINE · DEDICATION · DETERMINATION
-    </div>
-
-  </div>
 
   <div class="journey-content reveal">
 
@@ -1099,7 +1019,6 @@ footer strong {color:var(--gold)}
 </section>
 
 <!-- MY CREATIONS -->
-
 <section class="section" id="projects">
 
   <div class="section-heading reveal">
@@ -1170,7 +1089,6 @@ footer strong {color:var(--gold)}
 </section>
 
 <!-- MILESTONES -->
-
 <section class="section" id="achievements">
 
   <div class="section-heading reveal">
@@ -1218,7 +1136,6 @@ footer strong {color:var(--gold)}
 </section>
 
 <!-- FUTURE VISION -->
-
 <section class="future" id="future">
 
   <div class="reveal">
@@ -1238,7 +1155,6 @@ footer strong {color:var(--gold)}
 </section>
 
 <!-- CONTACT -->
-
 <section class="section" id="contact">
 
   <div class="section-heading reveal">
@@ -1272,21 +1188,17 @@ footer strong {color:var(--gold)}
 </main>
 
 <!-- BACK TO TOP -->
-
 <a class="back-to-top" id="backToTop" href="#home"
    aria-label="Back to top">↑</a>
 
 <!-- FOOTER -->
-
 <footer>
   <p>© <span id="year"></span> <strong>VGOAT</strong> — By Vivek Poonia</p>
   <p>Think Beyond the Limits.</p>
 </footer>
 
 <script>
-
 /* LOADER */
-
 const loader = document.getElementById("loader");
 
 window.addEventListener("load", () => {
@@ -1296,7 +1208,6 @@ window.addEventListener("load", () => {
 window.setTimeout(() => loader.classList.add("hide"), 3500);
 
 /* MOBILE NAVIGATION */
-
 const menuButton = document.getElementById("menuButton");
 const navLinks = document.getElementById("navLinks");
 
@@ -1321,12 +1232,10 @@ navLinks.querySelectorAll("a").forEach(link => {
 });
 
 /* CURRENT YEAR */
-
 document.getElementById("year").textContent =
   new Date().getFullYear();
 
 /* SCROLL REVEAL */
-
 const revealItems = document.querySelectorAll(".reveal");
 
 if ("IntersectionObserver" in window) {
@@ -1345,7 +1254,6 @@ if ("IntersectionObserver" in window) {
 }
 
 /* SCROLL PROGRESS AND ACTIVE NAVIGATION */
-
 const scrollProgress = document.getElementById("scrollProgress");
 const backToTop = document.getElementById("backToTop");
 const sections = document.querySelectorAll("main section[id]");
@@ -1387,7 +1295,6 @@ window.addEventListener("resize", updateScrollUI);
 updateScrollUI();
 
 /* INTERACTIVE 3D WORKSTATION */
-
 const workstationArea = document.getElementById("workstationArea");
 const workstation = document.getElementById("workstation");
 
@@ -1416,7 +1323,6 @@ if (finePointer && !reduceMotion) {
 }
 
 /* PROJECT CARD INTERACTION */
-
 if (finePointer && !reduceMotion) {
   document.querySelectorAll(".project-card").forEach(card => {
     card.addEventListener("pointermove", event => {
@@ -1434,7 +1340,6 @@ if (finePointer && !reduceMotion) {
     });
   });
 }
-
 </script>
 
 </body>
